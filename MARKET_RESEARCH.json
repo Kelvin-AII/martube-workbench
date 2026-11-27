@@ -1,0 +1,1157 @@
+{
+  "date": "2026-11-27",
+  "newItems": 100,
+  "interactionModels": 39,
+  "channels": 22,
+  "policy": "按市场玩法题材收录，本站试玩为原创小屏改编。参考是题材或机制来源，不声称100个原作移植或100个独立爆款排名。",
+  "marketEvidence": [
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "finding": "官方商店展示100M+下载，支持选择该合集作为代表渠道；不推出每款玩具都同样热门。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CEIpVxR_bGM",
+      "finding": "搜索返回Sand Tagious动力沙合集超过5000万观看的公开元数据；视频页直接读取受限。"
+    },
+    {
+      "url": "https://schylling.com/product/needoh-nice-cube/",
+      "finding": "品牌官方介绍该触感玩具的传播与凝胶挤压特征。"
+    }
+  ],
+  "sources": {
+    "needoh": {
+      "name": "Schylling · NeeDoh",
+      "url": "https://schylling.com/product/needoh-nice-cube/",
+      "type": "实物玩具",
+      "basis": "慢挤压、凝胶阻力与恢复的触感参考"
+    },
+    "putty": {
+      "name": "Crazy Aaron’s · Thinking Putty",
+      "url": "https://www.crazyaarons.com/blogs/explore/how-to-make-thinking-putty-pop",
+      "type": "品牌玩法",
+      "basis": "拉伸、揉捏、折叠和气泡的动作参考"
+    },
+    "sandvideo": {
+      "name": "Sand Tagious · 动力沙 ASMR",
+      "url": "https://www.youtube.com/watch?v=CEIpVxR_bGM",
+      "type": "视频频道",
+      "basis": "切、挖、压、平整动力沙的视频题材参考"
+    },
+    "sandtoy": {
+      "name": "Spin Master · Kinetic Sand",
+      "url": "https://www.spinmaster.com/en-GB/brands/kinetic/kinetic-sand-san-disfactory-set",
+      "type": "实物玩具",
+      "basis": "成型、挖球、切割、混合和纹理工具参考"
+    },
+    "jindo": {
+      "name": "JindoBlu · Antistress",
+      "url": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "type": "解压合集",
+      "basis": "按键、水面、牛顿摆、粉笔等桌面互动参考"
+    },
+    "history": {
+      "name": "Antistress · 官方更新记录",
+      "url": "https://apps.apple.com/us/app/antistress-relaxing-games/id1207565651",
+      "type": "解压合集",
+      "basis": "清洁地毯、硬币、摆正画框、木工、书架等机制参考"
+    },
+    "mava": {
+      "name": "Mava · ASMR 游戏合集",
+      "url": "https://mavagames.com/collections/asmr-games",
+      "type": "网站合集",
+      "basis": "切割、戳破、挤碎、涂色等常见玩法题材"
+    },
+    "silver": {
+      "name": "SilverGames · ASMR 合集",
+      "url": "https://www.silvergames.com/en/t/asmr",
+      "type": "网站合集",
+      "basis": "拉伸、木工、奶油、收纳、清洁等题材参考"
+    },
+    "satis": {
+      "name": "Poki · SatisBox",
+      "url": "https://poki.com/en/g/satisbox-mini-games",
+      "type": "互动游戏",
+      "basis": "剃除、清洁、填满与物品归位的交互参考"
+    },
+    "sorting": {
+      "name": "Poki · Family Sort",
+      "url": "https://poki.com/en/g/family-sort",
+      "type": "互动游戏",
+      "basis": "颜色分类和有序整理参考"
+    },
+    "cleaning": {
+      "name": "Poki · A Cleaning Story",
+      "url": "https://poki.com/en/g/a-cleaning-story",
+      "type": "互动游戏",
+      "basis": "拖动清洁与完成前后对比参考"
+    },
+    "screws": {
+      "name": "Poki · Nuts and Bolts",
+      "url": "https://poki.com/en/g/nuts-and-bolts-screwing-puzzle",
+      "type": "互动游戏",
+      "basis": "螺钉旋转、松脱与机械部件操作参考"
+    },
+    "fluid": {
+      "name": "Pavel Dobryakov · Fluid Simulation",
+      "url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "type": "互动网站",
+      "basis": "指尖驱动流动与色彩轨迹参考"
+    },
+    "silk": {
+      "name": "Yuri Vishnevsky · Silk",
+      "url": "https://weavesilk.com/",
+      "type": "互动网站",
+      "basis": "对称、旋转与丝带绘画参考"
+    },
+    "thisissand": {
+      "name": "Thisissand · 沙画",
+      "url": "https://thisissand.com/",
+      "type": "互动网站",
+      "basis": "彩沙落下、堆积与分层作画参考"
+    },
+    "sandspiel": {
+      "name": "Max Bittker · Sandspiel",
+      "url": "https://sandspiel.club/",
+      "type": "互动网站",
+      "basis": "颗粒沙盒与落沙堆积参考"
+    },
+    "danball": {
+      "name": "DAN-BALL · 物理互动合集",
+      "url": "https://dan-ball.jp/en/",
+      "type": "互动合集",
+      "basis": "液体、粉末、指南针和引力等机制参考"
+    },
+    "koala": {
+      "name": "Koalas to the Max",
+      "url": "https://koalastothemax.com/",
+      "type": "互动网站",
+      "basis": "逐级细分并揭晓图案参考"
+    },
+    "circle": {
+      "name": "Neal.fun · Perfect Circle",
+      "url": "https://neal.fun/perfect-circle/",
+      "type": "互动网站",
+      "basis": "描绘轨迹、观察形状的轻互动参考"
+    },
+    "patatap": {
+      "name": "Patatap",
+      "url": "https://patatap.com/",
+      "type": "互动网站",
+      "basis": "一次触碰触发图形反馈的机制参考"
+    },
+    "magnets": {
+      "name": "Magnetic Games",
+      "url": "https://www.youtube.com/channel/UCwnjkBGhMfrNjDBA3BjwVeA",
+      "type": "视频频道",
+      "basis": "磁性排列、连锁与搭建的视频题材参考"
+    },
+    "pottery": {
+      "name": "Rike Games · Pottery Master",
+      "url": "https://www.crazygames.com/game/pottery-master",
+      "type": "互动游戏",
+      "basis": "旋转陶土、拉坯、塑形与表面处理参考"
+    }
+  },
+  "items": [
+    {
+      "id": "market-gel-cube",
+      "name": "凝胶方块",
+      "family": "揉捏与触感",
+      "model": "soft",
+      "description": "按住方块的一个角，拖动拉伸，松开缓缓恢复。",
+      "sourceKey": "needoh",
+      "reference": "https://schylling.com/product/needoh-nice-cube/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-gel-drop",
+      "name": "水滴捏捏",
+      "family": "揉捏与触感",
+      "model": "soft",
+      "description": "从水滴边缘拉出一个小尾巴，松手让它缩回。",
+      "sourceKey": "needoh",
+      "reference": "https://schylling.com/product/needoh-nice-cube/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-putty-pull",
+      "name": "软泥拉丝",
+      "family": "揉捏与触感",
+      "model": "soft",
+      "description": "按住软泥向外拖，拉出绵长的软丝。",
+      "sourceKey": "putty",
+      "reference": "https://www.crazyaarons.com/blogs/explore/how-to-make-thinking-putty-pop",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-putty-fold",
+      "name": "软泥折叠",
+      "family": "揉捏与触感",
+      "model": "soft",
+      "description": "拖动边缘把软泥叠起来，松手保留柔软褶皱。",
+      "sourceKey": "putty",
+      "reference": "https://www.crazyaarons.com/blogs/explore/how-to-make-thinking-putty-pop",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-dough-roll",
+      "name": "面团滚压",
+      "family": "揉捏与触感",
+      "model": "soft",
+      "description": "压下滚筒让面团变扁，松开后缓缓恢复。",
+      "sourceKey": "sandtoy",
+      "reference": "https://www.spinmaster.com/en-GB/brands/kinetic/kinetic-sand-san-disfactory-set",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-pin-board",
+      "name": "针画压痕板",
+      "family": "揉捏与触感",
+      "model": "pin",
+      "description": "滑过细密的小针，留下可以重置的立体压痕。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-rubber-stretch",
+      "name": "弹力皮筋",
+      "family": "揉捏与触感",
+      "model": "string",
+      "description": "抓住皮筋中段拉开，松手看它来回振动。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-putty-poke",
+      "name": "软泥戳洞",
+      "family": "揉捏与触感",
+      "model": "pin",
+      "description": "逐处按下软泥，留下深浅不同的小凹洞。",
+      "sourceKey": "putty",
+      "reference": "https://www.crazyaarons.com/blogs/explore/how-to-make-thinking-putty-pop",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-foam-imprint",
+      "name": "记忆泡棉印章",
+      "family": "揉捏与触感",
+      "model": "pin",
+      "description": "拖出一道按压轨迹，看印痕慢慢消失。",
+      "sourceKey": "needoh",
+      "reference": "https://schylling.com/product/needoh-nice-cube/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-squish-mesh",
+      "name": "网格挤压球",
+      "family": "揉捏与触感",
+      "model": "soft",
+      "description": "挤压球体，网格中的软胶随按压鼓起。",
+      "sourceKey": "needoh",
+      "reference": "https://schylling.com/product/needoh-nice-cube/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-soap-slice",
+      "name": "切肥皂薄片",
+      "family": "切削与破碎",
+      "model": "cut",
+      "description": "从上到下划过肥皂，薄片一片片滑落。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sand-slice",
+      "name": "动力沙切层",
+      "family": "切削与破碎",
+      "model": "cut",
+      "description": "横向切开分层沙块，露出下面的纹理。",
+      "sourceKey": "sandvideo",
+      "reference": "https://www.youtube.com/watch?v=CEIpVxR_bGM",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sand-scoop",
+      "name": "动力沙挖球",
+      "family": "切削与破碎",
+      "model": "scoop",
+      "description": "点按沙面挖出圆勺，连续拖动留下凹槽。",
+      "sourceKey": "sandvideo",
+      "reference": "https://www.youtube.com/watch?v=CEIpVxR_bGM",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-soap-grid",
+      "name": "皂块切小方",
+      "family": "切削与破碎",
+      "model": "fracture",
+      "description": "点按或划过网格，逐颗切下小皂块。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-wood-shave",
+      "name": "木工刨花",
+      "family": "切削与破碎",
+      "model": "shave",
+      "description": "沿木板推过刨刀，卷起一条条薄刨花。",
+      "sourceKey": "history",
+      "reference": "https://apps.apple.com/us/app/antistress-relaxing-games/id1207565651",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-foam-cut",
+      "name": "海绵切条",
+      "family": "切削与破碎",
+      "model": "cut",
+      "description": "划过松软海绵，将它切成整齐的小条。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-jelly-dice",
+      "name": "果冻切丁",
+      "family": "切削与破碎",
+      "model": "fracture",
+      "description": "点开果冻方格，切下的小块会晃一晃。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-band-cut",
+      "name": "剪断橡皮筋",
+      "family": "切削与破碎",
+      "model": "fracture",
+      "description": "划过绷紧的彩色皮筋，逐条释放张力。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-chocolate-snap",
+      "name": "掰开巧克力",
+      "family": "切削与破碎",
+      "model": "fracture",
+      "description": "沿巧克力分格按下，咔哒掰开一小块。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-pencil-shave",
+      "name": "转动削铅笔",
+      "family": "切削与破碎",
+      "model": "shave",
+      "description": "拖动转动笔身，让彩色木屑一圈圈卷下。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-window-wash",
+      "name": "清洗小窗",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "来回擦去窗面污渍，露出明亮的窗外。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-rug-wash",
+      "name": "地毯洗净",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "拖动宽刷洗过地毯，恢复下方的几何纹样。",
+      "sourceKey": "history",
+      "reference": "https://apps.apple.com/us/app/antistress-relaxing-games/id1207565651",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-coin-polish",
+      "name": "硬币抛光",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "沿着硬币反复打磨，让暗沉表面变亮。",
+      "sourceKey": "history",
+      "reference": "https://apps.apple.com/us/app/antistress-relaxing-games/id1207565651",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-patio-wash",
+      "name": "高压水枪洗地",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "拖动水流，冲开地砖上灰褐色的污层。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-chalk-wipe",
+      "name": "擦净黑板",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "让板擦经过粉笔字，留下一块干净黑板。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-dish-wash",
+      "name": "洗掉盘子泡沫",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "用海绵擦走餐盘上的泡沫和小污点。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-dust-brush",
+      "name": "桌面扫尘",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "划过桌面的薄灰，恢复温暖木纹。",
+      "sourceKey": "cleaning",
+      "reference": "https://poki.com/en/g/a-cleaning-story",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-rust-remove",
+      "name": "金属除锈",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "一点点磨开锈迹，让金属反光重新出现。",
+      "sourceKey": "cleaning",
+      "reference": "https://poki.com/en/g/a-cleaning-story",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-snow-clear",
+      "name": "扫开积雪",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "拖动小雪铲，清出下面的石板小路。",
+      "sourceKey": "cleaning",
+      "reference": "https://poki.com/en/g/a-cleaning-story",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-eraser-paper",
+      "name": "橡皮擦铅笔印",
+      "family": "清洁与焕新",
+      "model": "wipe",
+      "description": "来回轻擦纸上的铅笔线，让画纸干净起来。",
+      "sourceKey": "satis",
+      "reference": "https://poki.com/en/g/satisbox-mini-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-phone-film",
+      "name": "揭手机保护膜",
+      "family": "剥离与揭晓",
+      "model": "peel",
+      "description": "从右上角拉起薄膜，露出发亮的屏幕。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-tape-strip",
+      "name": "撕美纹胶带",
+      "family": "剥离与揭晓",
+      "model": "peel",
+      "description": "沿着纸面揭开胶带，出现干净的留白边缘。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-gift-paper",
+      "name": "拆礼物包装",
+      "family": "剥离与揭晓",
+      "model": "peel",
+      "description": "拉开包装纸，慢慢揭晓里面的小礼物。",
+      "sourceKey": "satis",
+      "reference": "https://poki.com/en/g/satisbox-mini-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-label-remove",
+      "name": "揭瓶身标签",
+      "family": "剥离与揭晓",
+      "model": "peel",
+      "description": "从边角拉开纸标，让瓶身一点点露出来。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-scratch-card",
+      "name": "刮开小风景",
+      "family": "剥离与揭晓",
+      "model": "scratch",
+      "description": "用指尖刮开涂层，找出藏着的图案。",
+      "sourceKey": "koala",
+      "reference": "https://koalastothemax.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-wax-crackle",
+      "name": "敲开薄脆壳",
+      "family": "剥离与揭晓",
+      "model": "fracture",
+      "description": "一块块敲开薄壳，露出里面的柔软颜色。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-zipper-jacket",
+      "name": "拉开拉链",
+      "family": "剥离与揭晓",
+      "model": "zip",
+      "description": "沿着中央上下拖动，拉链齿逐段合上或打开。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-paper-tear",
+      "name": "沿线撕纸",
+      "family": "剥离与揭晓",
+      "model": "tear",
+      "description": "顺着中间的打孔线向下拖动，撕开一条纸缝。",
+      "sourceKey": "satis",
+      "reference": "https://poki.com/en/g/satisbox-mini-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-envelope-open",
+      "name": "拆开信封",
+      "family": "剥离与揭晓",
+      "model": "peel",
+      "description": "掀开信封表层，让一张小小的卡片出现。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sticker-reveal",
+      "name": "剥开贴纸拼图",
+      "family": "剥离与揭晓",
+      "model": "peel",
+      "description": "从边角剥开覆盖层，露出一幅几何小画。",
+      "sourceKey": "koala",
+      "reference": "https://koalastothemax.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-books-line",
+      "name": "书本整齐入架",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "把散落的小书拖到对应书槽，排成一行。",
+      "sourceKey": "history",
+      "reference": "https://apps.apple.com/us/app/antistress-relaxing-games/id1207565651",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-pencils-sort",
+      "name": "彩笔按色归位",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "拖动每支彩笔，放回同色的细长凹槽。",
+      "sourceKey": "sorting",
+      "reference": "https://poki.com/en/g/family-sort",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-coins-stack",
+      "name": "硬币整齐归盒",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "把一枚枚硬币拖进圆槽，收好一整盘。",
+      "sourceKey": "history",
+      "reference": "https://apps.apple.com/us/app/antistress-relaxing-games/id1207565651",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-plates-stack",
+      "name": "餐具放回托盘",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "将小盘子送回各自的位置，让桌面变整齐。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-fridge-tidy",
+      "name": "冰箱小物收纳",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "把散放的小罐子放入对应的冰箱格。",
+      "sourceKey": "satis",
+      "reference": "https://poki.com/en/g/satisbox-mini-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-socket-plug",
+      "name": "插头对位",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "拖动插头，靠近插座时轻轻吸入。",
+      "sourceKey": "satis",
+      "reference": "https://poki.com/en/g/satisbox-mini-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-bolts-tray",
+      "name": "螺帽归位盘",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "将六角螺帽送回工位，拼出整齐的工具盘。",
+      "sourceKey": "screws",
+      "reference": "https://poki.com/en/g/nuts-and-bolts-screwing-puzzle",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-socks-pair",
+      "name": "袜子配对收纳",
+      "family": "整理与归位",
+      "model": "order",
+      "description": "拖动小袜子，让每一双回到标记位置。",
+      "sourceKey": "satis",
+      "reference": "https://poki.com/en/g/satisbox-mini-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-frames-straight",
+      "name": "摆正小画框",
+      "family": "整理与归位",
+      "model": "straighten",
+      "description": "轻点或拖动画框，让倾斜的边缘恢复水平。",
+      "sourceKey": "history",
+      "reference": "https://apps.apple.com/us/app/antistress-relaxing-games/id1207565651",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-color-tubes",
+      "name": "彩色液体分类",
+      "family": "整理与归位",
+      "model": "sort",
+      "description": "先点一支试管，再点同色或空试管倒入顶层。",
+      "sourceKey": "sorting",
+      "reference": "https://poki.com/en/g/family-sort",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-pond-ripple",
+      "name": "指尖池塘",
+      "family": "水面与流体",
+      "model": "ripple",
+      "description": "轻点水面，涟漪一圈圈扩散。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-rain-rings",
+      "name": "雨滴圆环",
+      "family": "水面与流体",
+      "model": "ripple",
+      "description": "连续点按不同位置，叠出细密的水纹。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-ink-cloud",
+      "name": "水中墨滴",
+      "family": "水面与流体",
+      "model": "fluid",
+      "description": "按住拖出一缕墨色，让它缓慢散开。",
+      "sourceKey": "fluid",
+      "reference": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-fluid-ribbons",
+      "name": "彩色流体丝带",
+      "family": "水面与流体",
+      "model": "fluid",
+      "description": "拖动指尖，带起弯曲交叠的彩色流线。",
+      "sourceKey": "fluid",
+      "reference": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-paint-mix",
+      "name": "调色盘混色",
+      "family": "水面与流体",
+      "model": "mix",
+      "description": "在两团颜料之间来回搅拌，颜色逐步融合。",
+      "sourceKey": "sandtoy",
+      "reference": "https://www.spinmaster.com/en-GB/brands/kinetic/kinetic-sand-san-disfactory-set",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-marble-swirl",
+      "name": "大理石纹旋涡",
+      "family": "水面与流体",
+      "model": "fluid",
+      "description": "绕圈拖动，画出层层缠绕的纹理。",
+      "sourceKey": "fluid",
+      "reference": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-lava-globs",
+      "name": "熔岩灯泡泡",
+      "family": "水面与流体",
+      "model": "lava",
+      "description": "点一下让软泡泡升起，再慢慢沉下去。",
+      "sourceKey": "fluid",
+      "reference": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-water-fill",
+      "name": "小杯接水",
+      "family": "水面与流体",
+      "model": "pour",
+      "description": "按住屏幕接水，松手停下，观察水面慢慢升高。",
+      "sourceKey": "danball",
+      "reference": "https://dan-ball.jp/en/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-soap-bubbles",
+      "name": "吹一串肥皂泡",
+      "family": "水面与流体",
+      "model": "inflate",
+      "description": "按住吹出泡泡，松开后让它们轻轻漂走。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-drip-trails",
+      "name": "玻璃雨滴轨迹",
+      "family": "水面与流体",
+      "model": "fluid",
+      "description": "拖动带走雨滴，在玻璃上留下弯曲轨迹。",
+      "sourceKey": "fluid",
+      "reference": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sand-paint",
+      "name": "彩沙落画",
+      "family": "颗粒与沙盘",
+      "model": "grains",
+      "description": "按住洒下细沙，移动指尖画出一层层沙丘。",
+      "sourceKey": "thisissand",
+      "reference": "https://thisissand.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sand-stripes",
+      "name": "分层装沙瓶",
+      "family": "颗粒与沙盘",
+      "model": "grains",
+      "description": "沿瓶口洒沙，每次松手会换下一层颜色。",
+      "sourceKey": "thisissand",
+      "reference": "https://thisissand.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-zen-rake",
+      "name": "枯山水耙沙",
+      "family": "颗粒与沙盘",
+      "model": "rake",
+      "description": "拖动耙子，在砂面划出五道平行细纹。",
+      "sourceKey": "sandtoy",
+      "reference": "https://www.spinmaster.com/en-GB/brands/kinetic/kinetic-sand-san-disfactory-set",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sand-level",
+      "name": "沙面刮平",
+      "family": "颗粒与沙盘",
+      "model": "shave",
+      "description": "横向推过刮板，收走高出的沙粒，留下平整表面。",
+      "sourceKey": "sandvideo",
+      "reference": "https://www.youtube.com/watch?v=CEIpVxR_bGM",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sand-stamp",
+      "name": "沙面压印",
+      "family": "颗粒与沙盘",
+      "model": "pin",
+      "description": "在沙面按下图章，留下一个个整齐压印。",
+      "sourceKey": "sandtoy",
+      "reference": "https://www.spinmaster.com/en-GB/brands/kinetic/kinetic-sand-san-disfactory-set",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-sand-funnel",
+      "name": "漏斗细沙",
+      "family": "颗粒与沙盘",
+      "model": "grains",
+      "description": "拖动漏斗口，把沙粒慢慢分配到下面。",
+      "sourceKey": "sandspiel",
+      "reference": "https://sandspiel.club/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-tiny-hourglass",
+      "name": "指尖沙漏",
+      "family": "颗粒与沙盘",
+      "model": "hourglass",
+      "description": "点一下翻转沙漏，等细沙从窄口慢慢流下。",
+      "sourceKey": "danball",
+      "reference": "https://dan-ball.jp/en/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-confetti-jar",
+      "name": "彩纸碎片瓶",
+      "family": "颗粒与沙盘",
+      "model": "grains",
+      "description": "按住洒下一阵纸片，拖动指尖改变落点。",
+      "sourceKey": "sandspiel",
+      "reference": "https://sandspiel.club/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-bead-rain",
+      "name": "小珠落盘",
+      "family": "颗粒与沙盘",
+      "model": "grains",
+      "description": "按住撒下一串小珠，堆成五颜六色的小山。",
+      "sourceKey": "sandspiel",
+      "reference": "https://sandspiel.club/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-magnetic-grains",
+      "name": "磁性细粉",
+      "family": "颗粒与沙盘",
+      "model": "field",
+      "description": "拖动磁铁，细小的粉粒会朝着它排列。",
+      "sourceKey": "danball",
+      "reference": "https://dan-ball.jp/en/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-mechanical-keys",
+      "name": "机械键帽",
+      "family": "桌面与机关",
+      "model": "click",
+      "description": "轻点任意键帽，看到下压和弹起的清楚反馈。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-light-switches",
+      "name": "灯光开关排",
+      "family": "桌面与机关",
+      "model": "switch",
+      "description": "拨动每一个开关，点亮对应的一盏小灯。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-click-pen",
+      "name": "按动圆珠笔",
+      "family": "桌面与机关",
+      "model": "click",
+      "description": "按一下笔帽，笔尖伸出；再按一下收回。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-volume-knob",
+      "name": "阻尼旋钮",
+      "family": "桌面与机关",
+      "model": "dial",
+      "description": "绕着旋钮拖动，刻度会随手指一格格移动。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-fidget-spinner",
+      "name": "指尖陀螺",
+      "family": "桌面与机关",
+      "model": "spin",
+      "description": "拨一下叶片，让陀螺旋转并慢慢停下。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-gear-pair",
+      "name": "咬合齿轮",
+      "family": "桌面与机关",
+      "model": "spin",
+      "description": "转动大齿轮，观察小齿轮反方向跟转。",
+      "sourceKey": "danball",
+      "reference": "https://dan-ball.jp/en/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-newton-balls",
+      "name": "牛顿摆球",
+      "family": "桌面与机关",
+      "model": "cradle",
+      "description": "拉开最外侧的球，松开让动量在两端传递。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-domino-wave",
+      "name": "多米诺波浪",
+      "family": "桌面与机关",
+      "model": "domino",
+      "description": "轻点第一块，后面的骨牌接连倒下。",
+      "sourceKey": "magnets",
+      "reference": "https://www.youtube.com/channel/UCwnjkBGhMfrNjDBA3BjwVeA",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-combination-dial",
+      "name": "转盘小密码锁",
+      "family": "桌面与机关",
+      "model": "dial",
+      "description": "绕圈调到亮起的刻度，解开一格小锁扣。",
+      "sourceKey": "screws",
+      "reference": "https://poki.com/en/g/nuts-and-bolts-screwing-puzzle",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-screw-turn",
+      "name": "转出小螺钉",
+      "family": "桌面与机关",
+      "model": "dial",
+      "description": "绕着螺钉转动，让螺纹一点点升起来。",
+      "sourceKey": "screws",
+      "reference": "https://poki.com/en/g/nuts-and-bolts-screwing-puzzle",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-silk-mirror",
+      "name": "镜像丝绸画",
+      "family": "绘画与纹样",
+      "model": "draw",
+      "description": "拖出一条细线，另一侧会同步画出对称图案。",
+      "sourceKey": "silk",
+      "reference": "https://weavesilk.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-mandala-draw",
+      "name": "曼陀罗花纹",
+      "family": "绘画与纹样",
+      "model": "draw",
+      "description": "每一笔绕中心复制，画出均匀展开的小花。",
+      "sourceKey": "silk",
+      "reference": "https://weavesilk.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-kaleidoscope",
+      "name": "指尖万花筒",
+      "family": "绘画与纹样",
+      "model": "draw",
+      "description": "拖动彩色线条，让六角纹样慢慢铺开。",
+      "sourceKey": "silk",
+      "reference": "https://weavesilk.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-spirograph",
+      "name": "齿轮螺旋画",
+      "family": "绘画与纹样",
+      "model": "spiro",
+      "description": "按住让小圆沿大圆滚动，留下连续细线。",
+      "sourceKey": "danball",
+      "reference": "https://dan-ball.jp/en/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-spray-paint",
+      "name": "喷漆小画布",
+      "family": "绘画与纹样",
+      "model": "draw",
+      "description": "按住喷出细点，移动填满一片柔和颜色。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-pixel-fill",
+      "name": "像素格填色",
+      "family": "绘画与纹样",
+      "model": "fill",
+      "description": "逐格点亮像素，让隐藏的小图案出现。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-diamond-art",
+      "name": "点钻小图",
+      "family": "绘画与纹样",
+      "model": "fill",
+      "description": "点按空槽，放上一颗闪亮的菱形小钻。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-circle-trace",
+      "name": "随手画圆",
+      "family": "绘画与纹样",
+      "model": "draw",
+      "description": "绕中心画一圈，观察自己留下的手绘轮廓。",
+      "sourceKey": "circle",
+      "reference": "https://neal.fun/perfect-circle/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-dot-reveal",
+      "name": "小圆点揭图",
+      "family": "绘画与纹样",
+      "model": "reveal",
+      "description": "点开大圆，细分成更多小圆并揭晓图案。",
+      "sourceKey": "koala",
+      "reference": "https://koalastothemax.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-shape-tap",
+      "name": "轻触图形烟花",
+      "family": "绘画与纹样",
+      "model": "burst",
+      "description": "点一下，展开一组轻轻飘散的几何形状。",
+      "sourceKey": "patatap",
+      "reference": "https://patatap.com/",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-pottery-vase",
+      "name": "陶土拉坯",
+      "family": "塑形与搭建",
+      "model": "pottery",
+      "description": "沿陶土边缘上下拖动，改变花瓶的宽窄曲线。",
+      "sourceKey": "pottery",
+      "reference": "https://www.crazygames.com/game/pottery-master",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-wood-turn",
+      "name": "旋转木工",
+      "family": "塑形与搭建",
+      "model": "pottery",
+      "description": "拖动刀口，在旋转木材上车出一道曲线。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-icing-cake",
+      "name": "蛋糕挤奶油",
+      "family": "塑形与搭建",
+      "model": "draw",
+      "description": "按住挤出奶油，沿着小蛋糕画上一圈装饰。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-mow-lawn",
+      "name": "修剪小草坪",
+      "family": "塑形与搭建",
+      "model": "wipe",
+      "description": "拖动割草机，在高草中开出整齐的小路。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-stone-stack",
+      "name": "平衡小石堆",
+      "family": "塑形与搭建",
+      "model": "stack",
+      "description": "点一下放下一颗石头，拖动最上方调整位置。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-blocks-stack",
+      "name": "木块搭小塔",
+      "family": "塑形与搭建",
+      "model": "stack",
+      "description": "依次放下木块，看看能搭起多高的小塔。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-paper-fold",
+      "name": "折一张小纸",
+      "family": "塑形与搭建",
+      "model": "fold",
+      "description": "沿中线向内拖，让纸面折出清楚的折痕。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-paper-accordion",
+      "name": "纸风琴伸缩",
+      "family": "塑形与搭建",
+      "model": "fold",
+      "description": "左右拖动纸边，让折好的纸风琴展开再收起。",
+      "sourceKey": "silver",
+      "reference": "https://www.silvergames.com/en/t/asmr",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-balloon-pump",
+      "name": "慢慢吹气球",
+      "family": "塑形与搭建",
+      "model": "inflate",
+      "description": "按住让气球变大，松手让它晃晃悠悠飘起来。",
+      "sourceKey": "mava",
+      "reference": "https://mavagames.com/collections/asmr-games",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    },
+    {
+      "id": "market-string-pluck",
+      "name": "拨动弹力线",
+      "family": "塑形与搭建",
+      "model": "string",
+      "description": "拉开一根细线再松手，看它慢慢回到平静。",
+      "sourceKey": "jindo",
+      "reference": "https://play.google.com/store/apps/details?id=com.JindoBlu.Antistress",
+      "referenceScope": "玩法题材参考 · 原创小屏改编"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<script>
+if(new URLSearchParams(location.search).get('device')==='1')document.documentElement.classList.add('is-device');
+if(new URLSearchParams(location.search).get('embed')==='1')document.documentElement.classList.add('is-embedded');
+else{const q=new URLSearchParams(location.search);q.delete('embed');const id=location.hash.startsWith('#play/')?location.hash.slice(6):'';location.replace('./'+(q.size?'?'+q.toString():'')+'#library/games'+(id?'/'+id:''));}
+</script><link rel="stylesheet" href="./materials/game-embed.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f5ef"><meta name="description" content="300款只需1至5个按键的经典小游戏。收藏、标记已玩、自动保存评论，按顺序逐个试玩。">
+<title>游戏库马克图布 · 300款轻操作小游戏</title>
+<link rel="icon" href="./assets/flower.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./materials/device-player.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="#play/goldminer"><img src="./assets/flower.svg" width="38" height="38" alt=""><span>MarTUBE 游戏库</span></a><a class="tagline" href="./">返回素材库首页</a><span class="tagline">300 款小游戏</span><button id="sound-toggle" class="sound-toggle" aria-label="开启音效" aria-pressed="false"></button></header>
+<div class="workspace">
+<aside id="catalog" class="catalog" aria-label="游戏目录">
+<div class="catalog-heading"><h2>游戏目录</h2><span id="played-progress">已玩过 0 / 300</span><button id="catalog-close" class="icon-button" aria-label="关闭游戏目录"></button></div>
+<label class="search-box"><span id="search-icon"></span><input id="search" type="search" placeholder="搜索游戏" aria-label="搜索游戏" autocomplete="off"></label>
+<nav id="status-filters" class="status-filters" aria-label="试玩记录筛选"><button data-status="all" class="selected" aria-pressed="true">全部</button><button data-status="favorite" aria-pressed="false">收藏</button><button data-status="played" aria-pressed="false">已玩过</button><button data-status="unplayed" aria-pressed="false">未玩</button></nav>
+<div id="key-filters" class="key-filters" role="group" aria-label="按键数量筛选"><button data-count="0" class="selected" aria-pressed="true">全部按键</button><button data-count="1" aria-pressed="false">1键</button><button data-count="2" aria-pressed="false">2键</button><button data-count="3" aria-pressed="false">3键</button><button data-count="4" aria-pressed="false">4键</button><button data-count="5" aria-pressed="false">5键</button></div>
+<div id="category-filters" class="category-filters" role="group" aria-label="游戏类型">
+<button type="button" data-category="all" class="selected" aria-pressed="true">全部类型</button><button type="button" data-category="arcade" aria-pressed="false">经典街机</button><button type="button" data-category="puzzle" aria-pressed="false">益智棋盘</button><button type="button" data-category="sport" aria-pressed="false">运动竞技</button><button type="button" data-category="skill" aria-pressed="false">节奏反应</button><button type="button" data-category="relax" aria-pressed="false">轻松解压</button>
+</div>
+<div class="result-meta"><span id="result-count">300 款游戏</span><button id="clear-filters" hidden>清除筛选</button></div>
+<div id="game-list" class="game-list" role="group" aria-label="游戏列表"></div>
+<div id="empty-list" class="empty-list" hidden><h3>这里暂时没有游戏</h3><p id="empty-message">换个筛选条件，再找找看。</p><button id="empty-reset">查看全部游戏</button></div>
+<p class="storage-note">收藏与已玩记录保存在当前浏览器。<button id="about-open">关于体验版</button></p>
+</aside>
+<button id="catalog-backdrop" class="catalog-backdrop" aria-label="关闭游戏目录" hidden></button>
+<main id="main" class="main">
+<button id="catalog-open" class="catalog-open" aria-controls="catalog" aria-expanded="false"><span id="catalog-menu-icon"></span><span>游戏目录</span><span id="mobile-progress">0 / 300 已玩</span></button>
+<div class="play-layout">
+<section class="player" aria-label="当前游戏">
+<div class="game-heading"><div class="game-name"><h1 id="game-title">正在打开游戏…</h1><span id="control-count"></span></div><div class="game-utilities"><button id="restart-button" class="utility-button" title="重新开始"></button><button id="favorite-button" class="utility-button" aria-pressed="false"></button><button id="played-button" class="utility-button" aria-pressed="false"></button></div></div>
+<p id="game-description" class="game-description"></p>
+<div id="game-frame" class="game-frame">
+<div class="game-hud" aria-live="off"><span><small>得分</small><strong id="hud-score">0</strong></span><span id="hud-goal-wrap"><small>目标</small><strong id="hud-goal">慢慢来</strong></span><span id="hud-time-wrap" hidden><small>剩余</small><strong id="hud-time"></strong></span></div>
+<div class="canvas-wrap"><canvas id="game-canvas" width="640" height="440" role="img" aria-label="游戏画面，仅通过下方按键操作"></canvas><div id="game-overlay" class="game-overlay"><div class="overlay-content"><span id="overlay-icon"></span><h2 id="overlay-title">准备好了吗？</h2><p id="overlay-description">按下方任意操作键开始。</p><button id="overlay-restart" hidden>再玩一次</button></div></div></div>
+</div>
+<p id="game-message" class="game-message" aria-live="polite"></p>
+<div id="game-controls" class="game-controls" role="group" aria-label="游戏操作按键"></div>
+<p id="game-instructions" class="game-instructions"></p>
+
+<a id="game-source" class="game-source" target="_blank" rel="noreferrer" hidden></a><div class="switcher"><button id="previous-game" class="switch-button"></button><span id="game-position">2 / 300</span><button id="next-game" class="switch-button primary"></button><button id="random-game" class="switch-button random"></button></div>
+</section>
+<aside id="review-panel" class="review-panel" aria-labelledby="review-heading">
+<div class="review-heading"><h2 id="review-heading">共享评论</h2><span class="review-game-label" id="review-game-name">当前游戏</span></div>
+<p class="review-intro" id="review-autosave-hint">文字与快捷评论会自动保存</p>
+<label class="review-label" for="review-text">评论内容</label>
+<textarea id="review-text" class="review-text" rows="6" maxlength="4000" placeholder="记下这款游戏的体验、需要修改的地方…" aria-describedby="review-autosave-hint review-storage-note"></textarea>
+<div class="review-input-meta"><span id="review-save-status" class="review-save-status" role="status" aria-live="polite" data-state="idle">选择游戏后可记录</span><span id="review-char-count" class="review-char-count">0 / 4000</span></div>
+<div id="review-conflict" hidden><details><summary>查看最新共享记录</summary><pre id="review-remote-text"></pre></details><button type="button" id="review-use-remote">使用最新记录</button><button type="button" id="review-keep-mine">保存我的版本</button></div>
+<button type="button" id="review-restore-draft" hidden>恢复本机草稿</button>
+<h3 class="review-tags-title" id="review-tags-heading">快捷评论<span>可多选，再点取消</span></h3>
+<div id="review-tags" class="review-tags" role="group" aria-labelledby="review-tags-heading">
+<button type="button" data-review-tag="类型重复可删除" aria-pressed="false">类型重复可删除</button><button type="button" data-review-tag="保留" aria-pressed="false">保留</button><button type="button" data-review-tag="操作不顺手" aria-pressed="false">操作不顺手</button><button type="button" data-review-tag="难度太高" aria-pressed="false">难度太高</button><button type="button" data-review-tag="难度太低" aria-pressed="false">难度太低</button><button type="button" data-review-tag="画面需优化" aria-pressed="false">画面需优化</button><button type="button" data-review-tag="有Bug" aria-pressed="false">有Bug</button><button type="button" data-review-tag="待完善" aria-pressed="false">待完善</button>
+</div>
+<p id="review-storage-note" class="review-storage-note">每款游戏分别记录，切换后可继续编辑。</p>
+</aside>
+</div>
+</main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<dialog id="about-dialog" class="about-dialog"><button id="about-close" class="icon-button" aria-label="关闭说明"></button><img src="./assets/flower.svg" width="42" height="42" alt=""><h2>300 种小小的放空方式</h2><p>这里收录了 113 款原创体验和 187 款 ABA Games 开源小游戏。每款支持 1–5 个操作按键；部分游戏也可在画面上滑动、点击。</p><p>第一次实际操作会自动标记「已玩过」，也可以手动调整。收藏独立保存，下一款按当前筛选结果切换。收藏和已玩记录保存在当前浏览器，设备之间不会自动同步。</p><p>每款游戏都有独立评论区，评论和标签由所有访客共享，输入后自动保存；快捷评论可多选，再点一次取消。</p><p>ABA Games 作品根据 MIT 授权收录并适配本站，保留作者署名。<a href="./arcade/collection/credits.html" target="_blank" rel="noreferrer">来源与授权</a>。</p><p class="reference-note">玩法选型参考 <a href="https://poki.com/en/classic" target="_blank" rel="noreferrer">Poki 经典游戏目录</a>、<a href="https://poki.com/en/arcade" target="_blank" rel="noreferrer">街机目录</a>及 <a href="https://www.crazygames.com/game/gold-miner" target="_blank" rel="noreferrer">Gold Miner</a>。</p><button id="about-done" class="primary-button">回去玩一会儿</button></dialog>
+<script type="module" src="./materials/game-embed.js"></script>
+<script type="module" src="./app.js"></script>
+</body></html>

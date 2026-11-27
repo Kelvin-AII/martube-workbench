@@ -1,0 +1,9 @@
+.vercel/
+.env
+.env.*
+node_modules/
+.DS_Store
+*.zip
+*.log
+HANDOFF.md
+SENSORY_UPDATE.md
