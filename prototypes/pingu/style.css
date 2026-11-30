@@ -1,0 +1,157 @@
+:root {
+  color-scheme: light;
+  --ink: #20292a;
+  --muted: #637071;
+  --paper: #fbfaf6;
+  --line: #dcded7;
+  --tint: #e1f3fa;
+  --blue: #166583;
+  font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  font-synthesis: none;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-tap-highlight-color: transparent;
+}
+* {box-sizing: border-box}
+body {margin: 0; min-width: 240px}
+button,a,input {touch-action: manipulation}
+button {font: inherit; color: inherit; border: 0; background: none; cursor: pointer}
+button:focus-visible,a:focus-visible,input:focus-visible {outline: 3px solid #11688e; outline-offset: 3px}
+button:disabled {cursor: default}
+button svg,.guide-row svg,.stage-hint svg {
+  display: block; width: 20px; height: 20px; fill: none;
+  stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0;
+}
+[hidden] {display: none !important}
+.app-page {max-width: 1540px; margin: auto; padding: 0 clamp(24px,4.5vw,80px) 35px}
+.site-header {height: 86px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line)}
+.brand,.header-actions,.stage-controls,.stage-hint,.outline-button,.icon-button,.case-front,.function-tab,.guide-row {display: flex; align-items: center}
+.brand {gap: 14px; color: var(--ink); text-decoration: none; width: fit-content; font-weight: 750; font-size: 17px; letter-spacing: .06em}
+.brand img {width: 100px; height: 42px; object-fit: contain}
+.header-actions {gap: 11px}
+.icon-button,.outline-button,.case-front,#case-front {padding: 0 15px; height: 40px; border-radius: 22px; justify-content: center; gap: 8px; font-size: 13px; font-weight: 600; white-space: nowrap}
+.icon-button {border: 1px solid #d1d7d3; padding: 0; width: 41px; background: #fffdf9}
+.outline-button,#screen-mode-button {color: #fff; background: var(--ink)}
+.outline-button svg {width: 16px; height: 16px}
+.icon-button:hover,#case-front:hover {background: #edf2ef}
+.outline-button:hover {background: #34484b}
+.showroom {display: grid; grid-template-columns: minmax(0,1.92fr) minmax(296px,1fr); column-gap: clamp(26px,3.5vw,64px); margin-top: clamp(30px,4vh,58px)}
+.product-preview {position: relative; min-width: 0}
+.product-heading {margin-bottom: 22px}
+.series-label {display: flex; width: fit-content; align-items: center; gap: 8px; font-size: 12px; line-height: 1.5; font-weight: 650; letter-spacing: .13em; margin: 0 0 6px; color: #47575b}
+.series-label::before {content: ""; width: 8px; height: 8px; border-radius: 50%; background: #66bddb}
+.product-heading h1 {font-size: clamp(36px,4.2vw,72px); letter-spacing: -.06em; line-height: 1.12; margin: 0; font-weight: 730; text-wrap: balance}
+.case-stage {
+  position: relative; width: 100%; height: clamp(407px,56vh,625px);
+  border-radius: 28px; overflow: hidden; isolation: isolate;
+  background-color: #b8e0ee;
+  background-image: radial-gradient(ellipse at 56% 46%,#e2f0ec 0,rgba(222,241,244,.78) 27%,transparent 66%), linear-gradient(137deg,#99cfe4 0%,#cce8eb 57%,#abd6e5 100%);
+}
+.case-stage::before,.case-stage::after {content: ""; position: absolute; z-index: -1; pointer-events: none}
+.case-stage::before {
+  inset: 0;
+  background-image: radial-gradient(circle at center,rgba(255,255,255,.56) .8px,transparent 1px);
+  background-size: 8px 8px;
+  mask-image: linear-gradient(130deg,#000 0%,transparent 33%,transparent 63%,#000 100%);
+}
+.case-stage::after {
+  width: 138%; height: 52%; border: 1.4px solid #f2fbff8c; border-radius: 50%;
+  bottom: -31%; left: -18%; transform: rotate(-8deg);
+  box-shadow: 0 10px 0 -8px #cdeaf3,0 19px 0 -16px #fff9;
+}
+#case-mount {position: absolute; inset: 0; z-index: 0; touch-action: none}
+#case-mount canvas {display: block; width: 100%; height: 100%; touch-action: none; cursor: grab}
+#case-mount canvas:active {cursor: grabbing}
+#screen-anchor {position: absolute; top: 0; left: 0; width: 256px; height: 256px; transform-origin: 0 0; border-radius: 50%; z-index: 1}
+.stage-controls {padding: 13px 2px 0; justify-content: space-between; gap: 7px 10px; flex-wrap:wrap}
+.case-actions {display:flex; align-items:center; gap:6px; margin-left:auto}
+.case-actions #case-lid {height:34px; padding:0 12px; background:#263e44; color:white; font-size:12px}
+.case-actions #case-lid:disabled {opacity:.45}
+.hardware-picker {margin-top:17px; padding-top:12px; border-top:1px solid var(--line)}
+.hardware-row {display:flex; align-items:center; flex-wrap:wrap; gap:7px}
+.hardware-row + .hardware-row {margin-top:9px}
+.hardware-row h2 {margin:0 8px 0 0; font-size:13px; font-weight:650; color:#4d5d60}
+.hardware-row button {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:37px;
+  padding:4px 13px; border:1px solid #d4dad6; border-radius:12px;
+  font-size:13px; font-weight:600; background:#fffefa; color:#516066;
+}
+.hardware-row button:hover {border-color:#95a8aa}
+.hardware-row button[aria-pressed=true] {border-color:#528493; color:#255b69; background:#eaf4f3; box-shadow:inset 0 0 0 .5px #528493}
+.body-sample,.cover-sample {position:relative; display:inline-grid; place-items:center; flex:none; width:19px; height:19px}
+.body-sample {background:linear-gradient(145deg,#fffefa,#dddcd3); border:1px solid #b6bdb8; box-shadow:inset -1px -1px 2px #9caaa735}
+.body-sample::after {content:""; width:61%; aspect-ratio:1; border-radius:50%; background:radial-gradient(at 38% 30%,#62838c,#33444d 70%)}
+.classic-sample {width:16px; height:20px; margin:0 1.5px; border-radius:5px}
+.round-sample {border-radius:50%}
+.apple-sample {width:18px; height:16px; margin:3px .5px 0; border-radius:53% 52% 45% 44%; background:linear-gradient(125deg,#ec876d,#c94838 75%)}
+.apple-sample::before {position:absolute; content:""; top:-3px; left:7px; width:8px; height:4px; background:#668e5d; border-radius:80% 10%; transform:rotate(-15deg)}
+.flower-sample::before {content:""; width:9px; height:9px; border-radius:50%; background:#d8a941; box-shadow:0 -5px #eab947,5px -1px #edc458,3px 5px #f2ca63,-3px 5px #efc455,-5px -1px #eebd49}
+.flower-sample::after {content:""; position:absolute; width:6px; height:6px; border-radius:50%; background:#805e39}
+.case-unavailable ~ .hardware-picker {display:none}
+.stage-hint {margin: 0; gap: 8px; font-size: 12px; line-height: 1.5; color: var(--muted)}
+.stage-hint svg {width: 17px; height: 17px}
+#case-front {display: inline-flex; align-items: center; height: 34px; border: 1px solid #ccd2ce; background: #fffdf8; padding: 0 12px; font-size: 12px}
+#case-front svg {width: 15px; height: 15px}
+.focus-mode .stage-controls,.focus-mode .header-actions,.focus-mode .hardware-picker {visibility: hidden}
+.control-panel {container-type: inline-size; min-width: 0; align-self: start; margin-top: clamp(79px,6.85vw,109px); padding: clamp(19px,2vw,31px); border: 1px solid #dce0db; background: #fffefa; border-radius: 25px; box-shadow: 0 4px 16px #263a4005}
+.panel-heading h2 {line-height: 1.25; font-size: clamp(22px,2vw,31px); font-weight: 700; letter-spacing: -.04em; margin: 0 0 18px}
+.function-tabs {display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 2px; background: #eef0eb; padding: 4px; border-radius: 13px; margin: 0 0 22px}
+.function-tab {flex-direction:column; justify-content: center; height:49px; gap:4px; font-size:12px; font-weight:600; border-radius:10px; color:#607173; padding:0; white-space:nowrap}
+.function-tab svg {width: 17px; height: 17px}
+.function-tab.is-selected,.function-tab[aria-pressed=true],.function-tab[aria-selected=true] {color: #fff; background: #263e44; box-shadow: 0 2px 4px #35434622}
+.selection-heading {display: flex; justify-content: space-between; align-items: center; margin: 0 0 12px}
+.selection-heading h3 {font-size: 14px; font-weight: 650; margin: 0}
+.wallpaper-grid,.material-grid {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px}
+.choice-card {display: flex; flex-direction: column; align-items: center; text-align: center; justify-content: start; gap: 7px; min-width: 0; position: relative; border-radius: 11px; padding: 4px 4px 8px; border: 1.5px solid transparent; transition: background .16s,border-color .16s}
+.choice-card img {width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; height: auto; display: block; user-select: none}
+.choice-card span {font-size: clamp(10px,.9vw,13px); line-height: 1.4; font-weight: 550; color: #515d5c}
+.choice-card:hover {background: #f1f6f5}
+.choice-card.is-selected,.choice-card[aria-pressed=true] {outline: 1px solid #4696b3; border-color: #4696b3; background: #eaf5f8}
+.choice-card.is-selected::after {content: '✓'; position: absolute; top: 7px; right: 7px; border-radius: 50%; width: 16px; height: 16px; display: grid; place-items: center; color: #fff; background: #276a82; font: bold 11px/1 system-ui; border: 1px solid #fff}
+.choice-card.is-selected span {color: #1c5f78}
+.material-grid img {object-fit: contain; background: #f6f5ef}
+#selection-description {font-size: 12px; color: #637170; line-height: 1.7; margin: 13px 0 0}
+.controls-guide {margin-top: 21px; border-top: 1px solid var(--line); padding-top: 15px}
+.controls-guide h3 {font-size: 13px; margin: 0 0 10px}
+.guide-row {gap: 11px; font-size: 12px; color: #526064; line-height: 1.55; margin: 8px 0}
+.guide-row svg {width: 19px; height: 19px; color: #2b647a}
+.guide-row strong,.guide-row b {color: var(--ink); font-weight: 650}
+.sr-only,.visually-hidden {position: absolute!important; clip-path: inset(50%); width: 1px; height: 1px; margin: -1px; overflow: hidden; white-space: nowrap}
+@media (min-width: 1500px) {.showroom {grid-template-columns: minmax(0,1.85fr) minmax(360px,1fr)}}
+@media (max-width: 1170px) {.function-tab {gap: 4px; font-size: 12px} .function-tab svg {width: 14px; height: 14px}}
+@media (max-width: 1000px) {.showroom {gap: 20px; grid-template-columns: minmax(0,1.5fr) minmax(275px,1fr)} .control-panel {padding: 17px} .wallpaper-grid,.material-grid {gap: 4px}}
+@media (max-width: 740px) {
+  .app-page {padding: 0 18px 26px}
+  .site-header {height: 66px} .brand {gap: 8px; font-size: 14px} .brand img {width: 80px; height: 34px}
+  .header-actions {gap: 7px} .icon-button,.outline-button {height: 36px} .icon-button {width: 36px} .outline-button {font-size: 12px}
+  .showroom {display: flex; flex-direction: column; gap: 24px; margin-top: 26px}
+  .product-heading {margin-bottom: 15px} .product-heading h1 {font-size: 39px} .series-label {font-size: 11px; margin-bottom: 4px}
+  .case-stage {height: clamp(330px, min(108vw,54svh),485px); border-radius: 22px}
+  .stage-controls {padding-top: 9px} .stage-hint {font-size: 11px} 
+  .control-panel {margin: 0; width: 100%; border-radius: 20px; padding: 18px}
+  .function-tabs {margin-bottom: 16px} .choice-card span {font-size: 12px}
+  .wallpaper-grid,.material-grid {gap: 8px}
+}
+@media(max-width: 355px) {.app-page {padding: 0 10px 18px} .brand span {display: none} .stage-hint {max-width: 65%} .control-panel {padding: 12px}}
+body.pure-mode {min-width: 0; margin: 0; background: #06090a; overflow: hidden}
+.pure-mode .site-header,.pure-mode .product-heading,.pure-mode .stage-controls,.pure-mode .hardware-picker,.pure-mode .control-panel,.pure-mode #case-mount,.pure-mode .site-footer {display: none}
+.pure-mode .app-page,.pure-mode .showroom,.pure-mode .product-preview {display: contents}
+.pure-mode #case-stage {
+  position: fixed; inset: 0; margin: auto; width: min(100vw,100vh); height: min(100vw,100vh);
+  width: min(100vw,100dvh); height: min(100vw,100dvh); background: transparent; border-radius: 50%; overflow: hidden;
+}
+.pure-mode #case-stage::before,.pure-mode #case-stage::after {display: none}
+.pure-mode #screen-anchor {width: 100%!important; height: 100%!important; left: 0!important; top: 0!important; transform: none!important; visibility: visible!important; pointer-events: auto!important}
+@media(prefers-reduced-motion:reduce) {*,*::before,*::after {animation-duration: .001ms!important; transition-duration: .001ms!important; scroll-behavior: auto!important}}
+#selection-count {font-size: 11px; color: #738182; font-variant-numeric: tabular-nums}
+.case-stage.case-unavailable #screen-anchor {height: auto; width: min(78%,290px); aspect-ratio: 1; left: 50%; top: 50%; transform: translate(-50%,-50%); box-shadow: 0 0 0 7px #272c32}
+body.pure-mode {min-height: 100vh; min-height: 100dvh}
+
+@container (max-width: 355px) {
+  .function-tab {font-size:11px}
+}
+@media (max-width:400px) {
+  .hardware-row {gap:5px}
+  .hardware-row h2 {margin-right:3px; font-size:12px}
+  .hardware-row button {gap:5px; padding-inline:8px; font-size:12px}
+}
