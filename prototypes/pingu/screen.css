@@ -1,0 +1,170 @@
+#screen-anchor {position:absolute; top:0; left:0; transform-origin:0 0}
+.watch-screen {
+  position:relative; width:100%; height:100%; overflow:hidden; isolation:isolate;
+  container-type:inline-size; border-radius:50%; clip-path:circle(50%); touch-action:none;
+  color:#233942; background:#f4f4ef; user-select:none; -webkit-user-select:none;
+  font-family:"Arial Rounded MT Bold","PingFang SC","Microsoft YaHei",sans-serif;
+  --clock-ink:#163948; --dock-fill:rgba(253,251,242,.88);
+}
+.watch-screen [hidden] {display:none!important}
+.watch-screen[data-powered=false] {background:#080a0d}
+.watch-screen[data-powered=false] > * {visibility:hidden}
+.watch-screen[data-wallpaper=night] {--clock-ink:#fff5d9; --dock-fill:rgba(28,41,65,.88)}
+.watch-screen button {
+  appearance:none; border:0; padding:0; margin:0; font:inherit;
+  color:inherit; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent;
+}
+.watch-screen :is(button,input):focus-visible {outline:2px solid #286699; outline-offset:1px}
+.watch-screen svg {display:block; width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.watch-face,#game-surface,.circle-view {position:absolute; inset:0; overflow:hidden}
+.watch-face {background:#e9e5d7; touch-action:none; cursor:grab}
+.watch-face:active {cursor:grabbing}
+.watch-face img {display:block; width:100%; height:100%; object-fit:cover}
+.watch-clock {
+  position:absolute; top:7%; left:50%; transform:translateX(-50%);
+  display:grid; justify-items:center; line-height:.95; color:var(--clock-ink);
+}
+.watch-clock time {font-size:10.6cqw; font-weight:820; letter-spacing:-.055em; font-variant-numeric:tabular-nums}
+.watch-clock span {margin-top:1.3cqw; font-size:3.2cqw; font-weight:700; letter-spacing:.04em}
+.watch-dock {
+  position:absolute; left:50%; bottom:6%; transform:translateX(-50%); display:flex; align-items:center;
+  padding:0; border-radius:50%; background:var(--dock-fill); color:var(--clock-ink);
+  box-shadow:inset 0 0 0 .3cqw #ffffff60,0 .7cqw 3cqw #17232c1f;
+}
+.watch-dock button {display:grid; place-items:center; width:16.7cqw; height:16.7cqw; border-radius:50%; background:transparent}
+.watch-dock svg {width:7.8cqw; height:7.8cqw; stroke-width:1.9}
+.watch-dock button:active {background:#50697a22}
+#game-surface {inset:0; touch-action:none}
+#squish-canvas {display:block; width:100%; height:100%; outline:none; touch-action:none}
+#screen-loading {position:absolute; inset:38% 12% auto; text-align:center; font-size:4cqw; pointer-events:none}
+.watch-screen .glass-button {
+  position:absolute; width:16cqw; height:16cqw; display:grid; place-items:center;
+  border-radius:50%; color:#344e5a; background:#fffdf4eb;
+  box-shadow:inset 0 0 0 .3cqw #ffffff90,0 .6cqw 1.7cqw #2c37471b;
+}
+.watch-screen .glass-button:active {background:#e5edef}
+.glass-button svg {width:6.2cqw; height:6.2cqw}
+.top-left {top:12%; left:17%}
+.game-controls {
+  position:absolute; left:50%; bottom:5.5%; transform:translateX(-50%);
+  display:flex; align-items:center;
+}
+.game-controls button {
+  position:relative; display:grid; place-items:center; isolation:isolate;
+  width:15cqw; height:15cqw; border-radius:50%; background:transparent; color:#314957;
+}
+.game-controls button::before {
+  content:""; position:absolute; z-index:-1; inset:2.15cqw; border-radius:50%;
+  background:rgba(252,251,246,.45); box-shadow:inset 0 0 0 .28cqw #fff7;
+}
+.game-controls button:active::before {background:rgba(252,251,246,.78)}
+.game-controls svg {width:4.9cqw; height:4.9cqw}
+.circle-view {background:#e6f1f3; color:#203c48}
+.circle-title {
+  position:absolute; top:24%; left:50%; transform:translateX(-50%);
+  font-weight:750; line-height:1; font-size:6cqw; margin:0; white-space:nowrap;
+}
+/* Five stations around one dial, with a free centre for the pure-screen exit. */
+#function-launcher {
+  isolation:isolate; color:#f4f1e8; background:
+    radial-gradient(ellipse at 30% 24%,#324450 0,transparent 42%),
+    radial-gradient(ellipse at 77% 76%,#243e42 0,transparent 50%),#182633;
+}
+#function-launcher::before {
+  content:""; pointer-events:none; position:absolute; inset:2%; border-radius:50%;
+  background:repeating-conic-gradient(from -.25deg,#a5bbc276 0deg .6deg,transparent .6deg 6deg);
+  mask:radial-gradient(closest-side,transparent 95%,#000 95.5%);
+}
+.dial-sectors {
+  position:absolute; inset:6%; border-radius:50%;
+  background:repeating-conic-gradient(from -36deg,#a8c6c94f 0deg .55deg,transparent .8deg 72deg);
+}
+.dial-sectors::after {
+  pointer-events:none; content:""; position:absolute; left:50%; top:50%;
+  width:2.1cqw; aspect-ratio:1; transform:translate(-50%,-50%); border-radius:50%;
+  background:#c2d4d6; box-shadow:0 0 0 1.6cqw #24323c,0 0 0 1.9cqw #7f969d66;
+}
+.dial-sectors button {
+  position:absolute; width:34%; height:31%; transform:translate(-50%,-50%); border-radius:26%;
+  background:none; display:flex; flex-direction:column; align-items:center;
+  justify-content:center; gap:.6cqw; min-width:0; color:#f4f2ed;
+}
+.dial-sectors [data-launch=wallpaper] {left:50%; top:17%}
+.dial-sectors [data-launch=squish] {left:82%; top:40%}
+.dial-sectors [data-launch=sand] {left:70%; top:77%}
+.dial-sectors [data-launch=food] {left:30%; top:77%}
+.dial-sectors [data-launch=volume] {left:18%; top:40%}
+.dial-sectors button:focus-visible {outline:0; background:#cceeff17}
+.dial-art {
+  display:grid; place-items:center; position:relative;
+  width:18cqw; height:13cqw; pointer-events:none;
+  transition:transform .16s ease-out;
+}
+.dial-sectors button:active .dial-art {transform:scale(.93)}
+.dial-label {font-size:4.4cqw; font-weight:650; line-height:1.3; white-space:nowrap}
+.photo-stack img,.photo-stack::before {
+  position:absolute; width:13.5cqw; height:11.5cqw; border-radius:1.4cqw;
+}
+.photo-stack::before {
+  content:""; transform:translate(1.3cqw,-.4cqw) rotate(9deg);
+  background:linear-gradient(145deg,#fed8b7,#c28b6b); border:.35cqw solid #fff0d4;
+}
+.photo-stack img {
+  transform:translate(-.8cqw,.25cqw) rotate(-10deg); object-fit:cover;
+  object-position:center 48%; border:.8cqw solid #fff6d7;
+  box-shadow:0 1cqw 1.8cqw #080c194d;
+}
+.ball-sample img {width:20cqw; max-width:none; height:20cqw; position:absolute; object-fit:contain; pointer-events:none}
+.meal-dial i {
+  display:grid; place-items:center; width:12.8cqw; aspect-ratio:1; border-radius:50%;
+  border:.8cqw solid #f2fcff; transform:rotate(-12deg);
+  background:conic-gradient(from -22.5deg,#99ddff 0 45deg,#baf2ca 45deg 90deg,#ffde80 90deg 135deg,#ffbfb7 135deg 180deg,#c9bcff 180deg 225deg,#aceafa 225deg 270deg,#ffcade 270deg 315deg,#c9ed91 315deg);
+  box-shadow:.4cqw .8cqw 1.5cqw #090c164d;
+}
+.meal-dial i::after {content:""; width:4.2cqw; aspect-ratio:1; border-radius:50%; background:#275cac; border:.5cqw solid white}
+.grain-sample canvas {width:100%; height:100%; display:block}
+.wave-sample {display:flex; align-items:center; justify-content:center; gap:.7cqw}
+.wave-sample i {
+  display:block; height:4cqw; width:1.55cqw; border-radius:2cqw;
+  background:linear-gradient(150deg,#e0ffd0,#a5e2ac 52%,#56a58e);
+  box-shadow:inset -.2cqw -.2cqw .5cqw #42827a;
+}
+.wave-sample i:nth-child(2),.wave-sample i:nth-child(8) {height:7.4cqw}
+.wave-sample i:nth-child(3) {height:11.9cqw}
+.wave-sample i:nth-child(4) {height:15cqw}
+.wave-sample i:nth-child(5) {height:9.2cqw}
+.wave-sample i:nth-child(6) {height:12.5cqw}
+.wave-sample i:nth-child(7) {height:8.6cqw}
+#pure-exit-button {
+  display:none; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+  width:16.8cqw; height:16.8cqw; place-items:center; border-radius:50%;
+  color:#d9e6e8; background:#293a45; border:.4cqw solid #647781;
+  box-shadow:0 .6cqw 1.8cqw #0a131d5c;
+}
+#pure-exit-button svg {width:6.8cqw; height:6.8cqw}
+.pure-mode #pure-exit-button {display:grid}
+#sand-surface {background:#050a1a}
+#sand-canvas {width:100%; height:100%; display:block; touch-action:none; cursor:grab}
+#sand-canvas:active {cursor:grabbing}
+#sand-back {color:#e4f4ff; background:#102032ab; border:.35cqw solid #a4c8eb47}
+#volume-screen {background:#e0eef0}
+#volume-screen .circle-title {top:25%}
+#volume-value {
+  position:absolute; left:50%; top:38%; transform:translateX(-50%); font-size:19cqw;
+  font-weight:760; letter-spacing:-.065em; font-variant-numeric:tabular-nums; line-height:1;
+}
+.volume-track {position:absolute; inset:61% 16% auto; height:17cqw; display:flex; gap:2.5cqw; align-items:center}
+#volume-mute {flex:0 0 15cqw; height:15cqw; display:grid; place-items:center; background:#fffcf3; border-radius:50%}
+#volume-mute svg {width:7cqw; height:7cqw}
+#watch-volume {flex:1; min-width:0; width:100%; height:13cqw; accent-color:#306878; margin:0; touch-action:none}
+.screen-feedback {
+  position:absolute; top:75%; left:50%; transform:translateX(-50%); max-width:77%;
+  border-radius:8cqw; background:#213c49eb; color:#fff; font-size:4cqw; line-height:1.2;
+  padding:2.2cqw 3.5cqw; pointer-events:none; opacity:0; transition:opacity .16s; white-space:nowrap;
+}
+.screen-feedback.is-visible {opacity:1}
+.screen-feedback:empty {display:none}
+@media (prefers-reduced-motion:no-preference) {
+  .watch-face img.scene-change {animation:wallpaper-arrive 220ms ease-out}
+  @keyframes wallpaper-arrive {from {opacity:.38} to {opacity:1}}
+}

@@ -1,6 +1,6 @@
 import {sensoryItems} from './sensory-catalog.js';
 export const groups = [
- {id:'games',name:'游戏库',en:'PLAY',icon:'game',color:'#d4ef76',description:'300 款轻操作游戏，随时开始一局。',href:'#library/games',count:300},
+ {id:'games',name:'游戏库',en:'PLAY',icon:'game',color:'#d4ef76',description:'经典小游戏、像素游戏，以及你已有的吉蛙和 Pingu 玩法。',href:'#library/games',count:300},
  {id:'interaction',name:'解压库',en:'TOUCH',icon:'touch',color:'#f3c8e6',description:'100 个市场灵感新互动，探索切削、清洁、剥离、收纳与物理玩具。'},
  {id:'music',name:'音乐与歌词',en:'RHYTHM',icon:'music',color:'#c6b8fa',description:'让旋律有形状，让每一句歌词动起来。'},
  {id:'worlds',name:'场景与生态',en:'WORLDS',icon:'world',color:'#b7dfda',description:'一扇小小的窗，装下一个缓慢生长的世界。'},

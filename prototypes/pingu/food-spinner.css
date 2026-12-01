@@ -1,0 +1,54 @@
+#food-screen {
+  color:#20385b;
+  background:radial-gradient(circle at 36% 24%,#effdff 0%,#def6ff 72%,#c9e7fb 100%);
+}
+.food-spinner {position:absolute; inset:0; overflow:hidden; touch-action:manipulation}
+.food-dial {
+  position:absolute; width:90%; aspect-ratio:1; left:5%; top:4.4%;
+  isolation:isolate; border-radius:50%;
+  background:linear-gradient(155deg,#e5faff 0%,#a5e0ff 43%,#66adea 85%,#87c7f2);
+  box-shadow:0 .55cqw .3cqw #639bd3,0 1.6cqw 2.2cqw #3972a232,inset 0 .6cqw .45cqw #fff;
+}
+.food-wheel {
+  --bearing:0deg;
+  position:absolute; inset:2.4%; border-radius:50%; overflow:hidden;
+  transform:rotate(var(--bearing)); background:#e1f6ff;
+  box-shadow:0 0 0 .5cqw white,0 0 0 .75cqw #87bdef;
+}
+.food-sectors {width:100%; height:100%; display:block}
+.food-art {
+  position:absolute; width:22%; height:22%; display:block; pointer-events:none;
+  transform:translate(-50%,-50%) rotate(calc(0deg - var(--bearing)));
+  filter:drop-shadow(0 .55cqw .22cqw #55607c34);
+}
+.food-pointer {
+  position:absolute; top:-1.6%; left:50%; transform:translateX(-50%);
+  width:8.3%; height:10.8%; pointer-events:none;
+  filter:drop-shadow(0 .65cqw .4cqw #954e6950);
+}
+.food-pointer::before {
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(135deg,#ff9398,#ff586d 52%,#ea3e63);
+  clip-path:polygon(0 13%,8% 2%,18% 0,82% 0,92% 2%,100% 13%,97% 32%,58% 92%,50% 100%,42% 92%,3% 32%);
+}
+.watch-screen .food-hub {
+  position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  display:grid; place-items:center; width:34%; aspect-ratio:1; border-radius:50%;
+  background:radial-gradient(circle at 38% 28%,white 14%,#f8fdff 55%,#d9efff 86%);
+  box-shadow:inset 0 .7cqw .55cqw white,0 0 0 .52cqw white,0 .85cqw 0 .5cqw #91bad9,0 1.6cqw 2.2cqw #375d9d39;
+  -webkit-tap-highlight-color:transparent;
+}
+.food-face {display:block; width:90%; height:90%; object-fit:contain; pointer-events:none; user-select:none}
+.food-hub:active .food-face {transform:translateY(.45cqw) scale(.96)}
+.food-caption {
+  position:absolute; top:88.55%; left:50%; transform:translateX(-50%);
+  width:max-content; max-width:49%; padding:.7cqw 3.3cqw .95cqw;
+  color:#224768; background:#fffffff2; border-radius:6cqw;
+  font-size:5.2cqw; line-height:1.15; letter-spacing:.035em; font-weight:730;
+  box-shadow:0 .55cqw .9cqw #4d82a733; pointer-events:none;
+}
+.food-spinner:not([data-phase=result]) .food-caption {clip-path:inset(50%)}
+.watch-screen #food-back {
+  top:10%; left:14%; height:12.8%; width:12.8%;
+  background:#fffffff0; color:#35577a; box-shadow:0 .55cqw 1.2cqw #34659133;
+}

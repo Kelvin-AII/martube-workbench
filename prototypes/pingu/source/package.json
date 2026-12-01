@@ -1,0 +1,15 @@
+{
+  "name": "nienie-round-3d",
+  "version": "9.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:device && npm run build:workbench",
+    "build:device": "esbuild squish-engine.js --bundle --minify --format=esm --target=es2020 --outfile=../engine.bundle.js",
+    "build:workbench": "esbuild workbench-squish.js --bundle --minify --format=esm --target=es2020 --outfile=../../../materials/pingu/engine.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}
