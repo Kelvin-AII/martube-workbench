@@ -1,0 +1,6 @@
+.xiaomark-game .game-frame{border-color:#b2dcea;background:#eaf7ff}
+.xiaomark-game .game-hud,.xiaomark-game .game-frame.mine .game-hud{background:#e2f3fb;color:#243746}
+.xiaomark-game .game-key{background:#78c9e4;border-color:#315f81;color:#17394a;box-shadow:0 5px 0 #4e9dbe,0 8px 13px #315f8114}
+.xiaomark-game .game-key:is(:active,.is-down){box-shadow:0 1px 0 #4e9dbe;transform:translateY(4px)}
+.xiaomark-game .game-key kbd{color:#315f81}
+.xiaomark-game #game-canvas{image-rendering:auto}

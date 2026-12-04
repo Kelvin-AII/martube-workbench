@@ -46,3 +46,35 @@
   .sidebar { flex-direction: row; }
   .sidebar-content { flex: 1 1 0; }
 }
+
+/* Scrollable game directory nested directly beneath the library entry. */
+.game-subnav{padding:8px 0 8px 12px;margin:0 0 8px 10px;border-left:2px solid #e5dfef;min-width:0}
+.game-subnav input,.game-subnav select{width:100%;min-width:0;border:1px solid #dedbe6;border-radius:8px;background:#fff;padding:8px;font-size:12px;color:var(--ink)}
+.game-nav-filters{display:flex;gap:3px;margin:7px 0}.game-nav-filters button{flex:1;padding:5px 0;min-height:29px;font-size:11px;border:0;border-radius:5px;background:transparent;color:var(--muted)}
+.game-nav-filters button[aria-pressed=true]{background:#eae5f4;color:#5c4494;font-weight:650}
+.game-nav-meta{display:flex;justify-content:space-between;align-items:center;margin:9px 0;color:var(--muted);font-size:11px}.game-nav-meta button{border:0;background:none;padding:0;font-size:11px;color:inherit}
+.game-nav-list{display:flex;flex-direction:column;max-height:clamp(180px,calc(100dvh - 510px),420px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;font-size:12px}
+.game-nav-list a{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:9px 7px;border-radius:6px;flex-shrink:0}.game-nav-list a small{font-size:10px;color:var(--muted);white-space:nowrap}.game-nav-list a:hover{background:#f0edf7}.game-nav-list a[aria-current]{background:#eae5f4;color:#5c4494;font-weight:650}
+@media(min-width:761px){.games-view .sidebar{position:sticky;top:0;align-self:start;max-height:100dvh;overflow-y:auto}}
+@media(max-width:760px){.games-view .sidebar{display:block}.games-view .sidebar-content{overflow:visible}.games-view #group-nav{display:flex;flex-wrap:wrap}.games-view .game-subnav{order:2;flex:0 0 calc(100% - 10px)}.game-nav-list{max-height:240px}.games-view .sidebar-label,.games-view .side-home{display:none}}
+@media(max-width:760px){.games-view #group-nav>.side-link{order:2}.games-view #group-nav>.side-link[href="#library/games"]{order:0;flex-basis:100%}.games-view #group-nav>.game-subnav{order:1}}
+
+/* Collection links belong to the sidebar; individual games stay in the gallery. */
+.game-collections{display:flex;flex-direction:column;gap:4px;margin:0 0 12px}
+.game-collections a{display:block;padding:9px 8px;border-radius:7px;font-size:12px;line-height:1.5;color:var(--muted);white-space:normal}
+.game-collections a:hover{background:#e9f8fc;color:#147f9d}
+.game-collections a[aria-current=page]{background:#dff4fb;color:#147f9d;font-weight:650}
+.game-classic-filters{border-top:1px solid #cce6f0;padding-top:12px}
+
+@media(max-width:760px){.game-collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.game-collections a{padding:8px}}
+
+.function-library .proto-portrait{border:0;padding:0;height:210px;background:#f4ede4}.function-library .proto-portrait img{object-fit:cover}.functional-preview .timeline-label,.functional-preview #preview-play,.functional-preview #preview-restart{display:none}
+
+/* Materials contain games and device parameters. Keep game filters inside their group. */
+.material-game-group>summary{font-size:14px;font-weight:650;cursor:pointer;padding:10px 6px;color:#355a6d}
+.material-parameter-links{display:flex;flex-direction:column;gap:4px;margin-top:10px;padding-top:8px;border-top:1px solid #d5e5ed}
+.material-parameter-links a{display:block;padding:11px 10px;color:#355a6d;border-radius:9px;font-size:14px;text-decoration:none}
+.material-parameter-links a:hover,.material-parameter-links a[aria-current=page]{background:#dff3fb;color:#087ca6}
+
+/* No duplicate title band above each game collection. */
+#content>.proto-games,#content>.function-library{margin-top:0}

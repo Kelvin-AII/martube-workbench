@@ -1,0 +1,32 @@
+#content>.koi-gallery{max-width:1280px;margin:0 auto 30px;container-type:inline-size}
+.koi-nav{min-width:0;margin:0}
+.koi-nav>summary,#group-nav .koi-nav>summary{cursor:pointer;padding:9px 8px;font-size:12px;color:#315d71;font-weight:650}
+.koi-nav>a,.koi-nav>button{margin-left:11px}
+.ds-game-nav .koi-nav{padding:0;margin:0}
+.ds-game-nav .koi-nav>button{width:calc(100% - 11px)}
+.koi-filter{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 17px}
+.koi-filter button{padding:7px 13px;border:1px solid #c2e0ec;border-radius:20px;background:white;color:#31566a;font:inherit;font-size:12px;cursor:pointer}
+.koi-filter button[aria-pressed=true]{color:#124b66;background:#dff5ff;border-color:#9cd4ea;font-weight:700}
+.koi-sections>section+section{margin-top:26px}
+.koi-sections h2{margin:0 0 10px;color:#2e5569;font-size:15px}
+.koi-gallery .proto-portrait{height:auto;aspect-ratio:4/3;padding:0;border:0;background:#eaf8fd;position:relative}
+.koi-gallery .proto-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.koi-gallery .proto-card h3{margin:0;font-size:15px}
+.koi-gallery .proto-copy p{min-height:2.8em}
+.ds-game-card[data-source=koi] .ds-cover img{object-fit:contain;background:#eaf6fb}
+.koi-references{margin-top:25px;font-size:13px;color:#31566a}
+.koi-references summary{cursor:pointer;width:max-content}
+.koi-references ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px}
+.koi-references li{display:grid;align-content:start;gap:5px;padding:12px;border:1px solid #d6e8ee;border-radius:10px;background:#fff}
+.koi-references a{font-weight:700;text-decoration:underline;color:#176789}
+.koi-references .koi-example{font-weight:400;margin-left:6px}
+@container(min-width:960px){
+ .koi-sections .proto-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .koi-gallery .proto-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .koi-gallery .proto-copy{padding:10px}
+ .koi-gallery .proto-card h3{font-size:13px}
+ .koi-gallery .proto-actions{padding:0 8px 8px}
+ .koi-gallery .proto-actions button{padding:6px;font-size:11px}
+}

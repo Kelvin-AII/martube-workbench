@@ -1,0 +1,32 @@
+.idea-experiments{flex-wrap:wrap}
+.wage-lab{gap:20px}
+.wage-display{min-width:0;padding:22px;border:1px solid #bbdeeb;border-radius:22px;background:#fff;color:#214b62}
+.wage-clock{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#52768a;font-size:13px;font-variant-numeric:tabular-nums}
+.wage-clock span{background:#e7f5fa;color:#376780;padding:2px 6px;border-radius:5px;font-size:11px}
+.wage-clock span[hidden]{display:none}
+.wage-phase{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;color:#527589;font-size:13px}
+.wage-phase strong{padding:4px 8px;border-radius:7px;background:#e5f0f8;color:#305e78;font-size:13px}
+.wage-lab[data-phase=working] .wage-phase strong{background:#dcf5fa;color:#155c72}
+.wage-lab[data-phase=after] .wage-phase strong{background:#e4f6eb;color:#2e674d}
+.wage-total{margin-top:21px;display:grid;gap:5px}
+.wage-total>span{font-size:14px;font-weight:650;color:#416b81}
+.wage-total output{color:#204c65;font-size:clamp(27px,4.6vw,58px);font-weight:760;line-height:1.16;letter-spacing:-.04em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wage-rate{margin-top:12px;display:flex;flex-wrap:wrap;gap:7px}
+.wage-rate>span{border-radius:7px;background:#eef7fb;color:#315d73;padding:5px 8px;font-size:12px;font-variant-numeric:tabular-nums}
+.wage-scene{margin-top:20px;overflow:hidden;border:1px solid #c3e2ef;border-radius:15px;background:#f6fcfe}
+.wage-scene canvas{width:100%;height:auto;display:block}
+.wage-progress{padding:10px 12px 12px;color:#3d6a80;font-size:12px}
+.wage-progress div{display:flex;justify-content:space-between;gap:10px}
+.wage-progress div:last-child{margin-top:5px}
+.wage-controls{display:grid;gap:12px}
+.wage-controls h2{margin:0}
+.wage-controls label{display:grid;gap:5px;min-width:0;color:#2b556d;font-size:12px;font-weight:650}
+.wage-controls label[hidden]{display:none}
+.wage-controls input{width:100%;min-width:0;min-height:39px;border:1px solid #c1dce9;border-radius:8px;background:#fbfeff;color:#183e55;font:inherit;font-size:14px;padding:7px 8px}
+.wage-controls input:focus-visible,.wage-controls button:focus-visible{outline:2px solid #1782a5;outline-offset:2px}
+.wage-mode,.wage-actions{display:flex;gap:7px;flex-wrap:wrap}
+.wage-mode button[aria-pressed=true]{background:#dcf4fd;border-color:#90cfe2;color:#194e68}
+.wage-mode button,.wage-actions button{font-size:12px;padding:8px 10px}
+.wage-shift{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.wage-notice{margin:0;color:#4c6d80;font-size:12px;line-height:1.5}
+@media(max-width:620px){.wage-display{padding:16px}.wage-lab{gap:12px}}

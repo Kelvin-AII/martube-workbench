@@ -1,3 +1,9 @@
+import {wageItem} from './wage-item.js?v=wage1';
+import {koiItems} from './koi-items.js?v=koi1';
+import {tossItem} from './pairing-item.js?v=toss1';
+import {gestureItem} from './gesture-item.js?v=idea1';
+import {toolItems} from './tool-items.js?v=tools1';
+import {webItems} from './web-challenges.js?v=watch1';
 import {pixelGames} from './pixel-index.js';
 import {pinguItem,pinguMaterials} from './pingu/player.js';
 
@@ -40,6 +46,12 @@ const prototype = (source,id,name,description,options) => ({
   guide:description, ...options,
 });
 export const prototypeItems = [
+  ...webItems,
+  ...toolItems,
+  ...koiItems,
+  gestureItem,
+  tossItem,
+  wageItem,
   ...pixelGames.map(({id,title,description,keys,action:label})=>prototype('pixel',id,title,description,{
     group:'games', controls:keys.map(key=>key==='action'?action(label):direction(key)),
     image:'./prototypes/pixel/covers/'+id+'.jpg',
@@ -62,6 +74,8 @@ export const isGameItem = item => item?.group === 'games';
 export const isFrameItem = item => item?.kind === 'game' || item?.kind === 'prototype';
 
 export function prototypeFrameUrl(item) {
+  if(item.id===wageItem.id)return './prototypes/idea/wage.html?embed=1';
+  if(item.id===tossItem.id)return './prototypes/idea/pairing.html?embed=1';
   const base='./prototypes/'+item.source+'/index.html';
   if(item.source==='pixel')return base+'?embed=1#'+encodeURIComponent(item.typeId);
   return base+'?embed=1&component='+encodeURIComponent(item.typeId);
