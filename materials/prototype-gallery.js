@@ -5,9 +5,9 @@ const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>
 let closePreview;
 export function closePrototypePreview(){closePreview?.();}
 
-export function galleryHtml(items, isFavorite) {
+export function galleryHtml(items, isFavorite, {showFavorites=true}={}) {
   return items.map(item => `<article class="proto-card" data-collection="${item.source||'pingu'}">
-    <button class="proto-portrait" type="button" data-proto-open="${item.id}" aria-label="试玩${esc(item.name)}">
+    <button class="proto-portrait" type="button" data-proto-open="${item.id}" aria-label="${item.source==='tool'?'打开':'试玩'}${esc(item.name)}">
       <img src="${item.image}" alt="" loading="lazy" draggable="false">
     </button>
     <div class="proto-copy">
@@ -15,9 +15,9 @@ export function galleryHtml(items, isFavorite) {
       <p>${esc(item.description)}</p>
     </div>
     <div class="proto-actions">
-      <button type="button" class="secondary" data-proto-open="${item.id}">试玩</button>
+      <button type="button" class="secondary" data-proto-open="${item.id}">${item.source==='tool'?'打开':'试玩'}</button>
       <button type="button" class="primary" data-proto-add="${item.id}">＋ 加入工作台</button>
-      <button type="button" class="secondary proto-star" data-fav="${item.id}" aria-label="收藏${esc(item.name)}" aria-pressed="${isFavorite(item.id)}">${isFavorite(item.id)?'★':'☆'}</button>
+      ${showFavorites?`<button type="button" class="secondary proto-star" data-fav="${item.id}" aria-label="收藏${esc(item.name)}" aria-pressed="${isFavorite(item.id)}">${isFavorite(item.id)?'★':'☆'}</button>`:``}
     </div>
   </article>`).join('');
 }
@@ -40,15 +40,15 @@ export function openPrototypePreview(item,hooks){
   const returnFocus=document.activeElement;
   const dialog=document.createElement('dialog');
   dialog.className='proto-dialog';
-  dialog.setAttribute('aria-label',item.name+'试玩');
+  dialog.setAttribute('aria-label',item.name+(item.source==='tool'?'':'试玩'));
   dialog.innerHTML=`<div class="proto-dialog-head"><h2>${esc(item.name)}</h2><button type="button" class="icon-btn" data-close aria-label="关闭试玩">×</button></div>
     <div class="proto-screen"></div><p class="proto-guide">${esc(item.guide)}</p>
     <div class="proto-preview-keys" role="group" aria-label="试玩按键"></div>
-    <div class="proto-dialog-actions"><button type="button" class="secondary" data-fav="${item.id}" aria-label="收藏${esc(item.name)}" aria-pressed="${hooks.isFavorite(item.id)}">${hooks.isFavorite(item.id)?'★':'☆'}</button>
+    <div class="proto-dialog-actions">${hooks.showFavorites===false?``:`<button type="button" class="secondary" data-fav="${item.id}" aria-label="收藏${esc(item.name)}" aria-pressed="${hooks.isFavorite(item.id)}">${hooks.isFavorite(item.id)?'★':'☆'}</button>`}
     <button type="button" class="primary" data-add>＋ 加入工作台</button></div>`;
   const screen=dialog.querySelector('.proto-screen'),keys=dialog.querySelector('.proto-preview-keys');
   const on=(el,type,fn)=>el.addEventListener(type,fn,{signal});
-  let pingu,frame,ready=false;
+  let pingu,frame,ready=false,soundEnabled=false;
   const send=(command,data={})=>frame?.contentWindow?.postMessage({type:'martube:device-command',command,...data},location.origin);
   closePreview=()=>{
     if(signal.aborted)return;
@@ -62,7 +62,7 @@ export function openPrototypePreview(item,hooks){
   on(dialog,'close',closePreview);
   on(dialog.querySelector('[data-close]'),'click',closePreview);
   on(dialog.querySelector('[data-add]'),'click',()=>{if(hooks.add(item.id))closePrototypePreview();});
-  on(dialog.querySelector('[data-fav]'),'click',()=>hooks.toggle(item.id));
+  if(hooks.showFavorites!==false)on(dialog.querySelector('[data-fav]'),'click',()=>hooks.toggle(item.id));
   document.body.append(dialog);
   dialog.showModal();
   if(item.kind==='pingu'){
@@ -95,7 +95,7 @@ export function openPrototypePreview(item,hooks){
        event.data?.type!=='martube:device-ready'||event.data.id!==item.id)return;
     ready=event.data.ready;
     keys.querySelectorAll('button').forEach(button=>button.disabled=!ready);
-    send('sound',{value:false});
+    send('sound',{value:soundEnabled});
   });
   for(const control of item.controls){
     const button=document.createElement('button');
@@ -109,13 +109,35 @@ export function openPrototypePreview(item,hooks){
       button.setPointerCapture(event.pointerId);
       send('key',{control:control.id,down:true});
     });
-    for(const event of ['pointerup','pointercancel','lostpointercapture'])on(button,event,pointerUp);
+    for(const event of ['pointerup','lostpointercapture'])on(button,event,pointerUp);
+    on(button,'pointercancel',()=>item.series==='watch'?send('release-all'):pointerUp());
+    if(item.series==='watch'){
+      const actionKey=event=>['Space','Enter'].includes(event.code)&&!event.ctrlKey&&!event.metaKey&&!event.altKey;
+      on(button,'keydown',event=>{if(actionKey(event)){event.preventDefault();if(!event.repeat&&ready)send('key',{control:control.id,down:true});}});
+      on(button,'keyup',event=>{if(actionKey(event)){event.preventDefault();pointerUp();}});
+      on(button,'blur',()=>send('release-all'));
+    }
     on(button,'click',event=>{
       if(event.detail!==0||!ready)return;
       send('key',{control:control.id,down:true});
       setTimeout(pointerUp,90);
     });
     keys.append(button);
+  }
+  const web=item.source==='web';
+  const audible=web||item.source==='tool'&&['countdown','focus','interval','repeat','alarm','metro'].includes(item.typeId);
+  const resettable=web||item.source==='tool'&&['countdown','stopwatch','focus','interval','repeat','metro','breath','light'].includes(item.typeId);
+  if(audible||resettable){
+    const tools=document.createElement('div');
+    tools.className='proto-web-tools';
+    tools.innerHTML=`${resettable?`<button type="button" class="secondary" data-web-restart>${web?'重开':'复位'}</button>`:''}${audible?'<button type="button" class="secondary" data-web-sound aria-pressed="false">声音</button>':''}`;
+    dialog.querySelector('.proto-dialog-actions').prepend(tools);
+    if(resettable)on(tools.querySelector('[data-web-restart]'),'click',()=>send('restart'));
+    if(audible)on(tools.querySelector('[data-web-sound]'),'click',event=>{
+      soundEnabled=!soundEnabled;
+      event.currentTarget.setAttribute('aria-pressed',String(soundEnabled));
+      send('sound',{value:soundEnabled});
+    });
   }
   screen.append(frame);
 }

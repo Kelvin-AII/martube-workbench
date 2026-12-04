@@ -1,6 +1,8 @@
+import {functionItems} from './function-items.js?v=xiaomark1';
 import {sensoryItems} from './sensory-catalog.js';
 export const groups = [
- {id:'games',name:'游戏库',en:'PLAY',icon:'game',color:'#d4ef76',description:'经典小游戏、像素游戏，以及你已有的吉蛙和 Pingu 玩法。',href:'#library/games',count:300},
+ {id:'games',name:'素材库',en:'PLAY',icon:'game',color:'#d4ef76',description:'经典小游戏、像素游戏，以及你已有的吉蛙和 Pingu 玩法。',href:'#library/games',count:300},
+ {id:'functions',name:'功能模块',en:'LITTLE RITUALS',icon:'spark',color:'#ead8b9',description:'抽签、答案之书、敲木鱼，还有日常的小选择。'},
  {id:'interaction',name:'解压库',en:'TOUCH',icon:'touch',color:'#f3c8e6',description:'100 个市场灵感新互动，探索切削、清洁、剥离、收纳与物理玩具。'},
  {id:'music',name:'音乐与歌词',en:'RHYTHM',icon:'music',color:'#c6b8fa',description:'让旋律有形状，让每一句歌词动起来。'},
  {id:'worlds',name:'场景与生态',en:'WORLDS',icon:'world',color:'#b7dfda',description:'一扇小小的窗，装下一个缓慢生长的世界。'},
@@ -20,7 +22,7 @@ const rows = [
  ['interaction','trigger','触发互动','以屏幕按钮模拟实体玩具的触发信号。',['摇一摇星星','拍醒小伙伴','长按蓄力'],'trigger'],
  ['interaction','mechanism','电子机关','触发、等待、揭晓，给每一次点击一个小仪式。',['星球扭蛋机','翻牌小惊喜','迷你保险箱'],'mechanism'],
  ['interaction','fidget','解压反馈','不同的形变、节奏和触碰反馈。',['果冻按压','泡泡消消乐','弹簧小宇宙'],'fidget'],
- ['interaction','random','抽签与随机惊喜','随机选择，无预测含义；可以输入自己的备选项。',['好运小转盘','今天吃什么 · 午餐选择器','口袋小挑战'],'random'],
+ ['functions','random','抽签与随机惊喜','随机选择，无预测含义；可以输入自己的备选项。',['好运小转盘','今天吃什么 · 午餐选择器','口袋小挑战'],'random'],
  ['interaction','easter','隐藏彩蛋','尝试连续点击或输入屏幕上的按键序列。',['星星暗号','敲门小访客','午夜小礼物'],'easter'],
  ['interaction','drawing','像素画与创作','在小屏上画一幅属于自己的图，支持导出。',['像素涂鸦','星星印章','表情拼贴'],'drawing'],
  ['interaction','duo','双机互动','两个虚拟屏幕演示双机配合，未连接实体设备。',['隔空传爱心','朋友打招呼','口袋合奏'],'duo'],
@@ -37,7 +39,7 @@ const rows = [
 ];
 const originalCategories = rows.map(([group,id,name,description,titles,kind])=>({group,id,name,description,kind,items:titles.map((name,variant)=>({id:`${id}-${variant}`,category:id,group,kind,name,variant,duration:kind==='tools'?60:12,loop:!['mechanism','transition','theater','easter','random'].includes(kind)}))}));
 const replaced=new Set(['squish-0','squish-1','squish-2','fidget-0','fidget-1']);
-const collectedCategories=[...originalCategories.map(c=>({...c,items:c.items.filter(i=>!replaced.has(i.id))})).filter(c=>c.items.length),...sensoryItems.map(i=>({id:i.category,group:i.group,name:i.family,description:i.description,kind:i.kind,items:[i]}))];
+const collectedCategories=[{id:'function-tools',group:'functions',name:'日常小功能',description:'抽签、翻书和敲击计数。',kind:'functional',items:functionItems},...originalCategories.map(c=>({...c,items:c.items.filter(i=>!replaced.has(i.id))})).filter(c=>c.items.length),...sensoryItems.map(i=>({id:i.category,group:i.group,name:i.family,description:i.description,kind:i.kind,items:[i]}))];
 export const categories=[...collectedCategories.reduce((map,c)=>{if(map.has(c.id))map.get(c.id).items.push(...c.items);else map.set(c.id,{...c,items:[...c.items]});return map},new Map()).values()];
 export const items=categories.flatMap(c=>c.items);
 export const recipes=[

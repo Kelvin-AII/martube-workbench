@@ -1,0 +1,11 @@
+.function-library .proto-portrait{height:auto;aspect-ratio:1}
+.function-library .proto-portrait img{object-fit:contain}
+.preview-dialog:is(.tactile-preview,.functional-preview){background:#f6fcff;border-color:#c7e7f2}
+.preview-dialog:is(.tactile-preview,.functional-preview) .preview-top{background:#fff;border-color:#d7edf5}
+.preview-dialog:is(.tactile-preview,.functional-preview) .preview-stage{background:#edf9ff}
+.preview-dialog:is(.tactile-preview,.functional-preview) .preview-settings{background:#f8fcff}
+.preview-dialog:is(.tactile-preview,.functional-preview) .device-shell{background:#e1f4fc;border-color:#aad7e9;box-shadow:0 3px 0 #a3cede,0 16px 26px #3f7b9418,inset 0 2px 2px #fff}
+.preview-dialog:is(.tactile-preview,.functional-preview) .screen-wrap{border-color:#f8fdff;box-shadow:0 0 0 1px #a9d7e9}
+.preview-dialog:is(.tactile-preview,.functional-preview) .action-buttons button{background:#78c9e4;border-color:#4c98b7;color:#193b4b;box-shadow:0 3px 0 #4c98b7}
+.preview-dialog:is(.tactile-preview,.functional-preview) .transport button{background:#fff;color:#35677d;border-color:#b6dcea}
+.preview-dialog:is(.tactile-preview,.functional-preview) .eyebrow,.preview-dialog:is(.tactile-preview,.functional-preview) .touch-guide{color:#47788d}

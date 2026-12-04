@@ -1,0 +1,3 @@
+MediaPipe Tasks Vision 0.10.21 files are unmodified extracts of the npm release at https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.21.tgz. MediaPipe source and Apache 2.0 license are at https://github.com/google-ai-edge/mediapipe.
+
+The official Gesture Recognizer float16 task bundle (revision 1) comes from https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task. Model information and supported categories are documented at https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer. Use here is for the local workbench prototype.

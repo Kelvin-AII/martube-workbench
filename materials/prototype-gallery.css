@@ -114,3 +114,8 @@
   .proto-tabs a { padding: 8px 10px; font-size: 13px; }
   .proto-portrait { height: 137px; }
 }
+
+.classic-library .proto-card{content-visibility:auto;contain-intrinsic-size:auto 340px}
+.classic-library .proto-portrait{border:0;padding:0;aspect-ratio:384/264;height:auto}
+.classic-library .proto-portrait img{aspect-ratio:384/264;object-fit:cover}
+.classic-back{display:inline-block;margin:0 0 14px;font-size:13px;color:#62507f}

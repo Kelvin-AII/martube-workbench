@@ -1,37 +1,25 @@
 # MarTUBE Pocket Toy Workbench
 
-口袋玩具内容库与可操作的硬件工作台：从收藏中挑选游戏或效果，装进不同外形、不同屏幕的设备，再通过机身按键试玩。
+MarTUBE 口袋玩具设计工作台。浏览游戏与交互素材、组合设备外形和屏幕，并使用机身按键试玩。
 
-[在线工作台](https://martube-workbench.vercel.app/#studio/round) · [像素游戏](https://martube-workbench.vercel.app/#library/games/pixel) · [审美吉蛙](https://martube-workbench.vercel.app/#library/games/jiwa)
+[在线工作台](https://martube-workbench.vercel.app/#design) · [游戏交互库](https://martube-workbench.vercel.app/#library/games) · [方案库](https://martube-workbench.vercel.app/#designs)
 
 ## 功能
 
-- 游戏、解压和动效统一收藏。试玩时可以直接加入工作台，也可从收藏夹点「＋」装入设备。
-- 功能切换、前移排序和删除；方案自动保存到当前浏览器。
-- 口袋机、迷你掌机、苹果壳、鹅卵石和两款 Pingu 捏捏机外壳。
-- 方屏、圆屏、横长屏、竖长屏四种屏幕，外壳和屏幕独立选择。
-- 可点击的预览机身按键支持游戏控制、功能切换、菜单、电源、暂停与重开。
-- Pingu 3D 捏捏球沿用本地原型的六款模型，支持直接拖动揉捏、旋转、换球和复位。
-- 游戏库包含原有 300 款小游戏、10 款像素游戏和 10 个吉蛙玩法。Pingu 捏捏机的换壁纸、流沙、转盘、音量和六款捏捏球可独立加入设备。
-- 音乐与歌词、场景与生态、生活与情感、视觉组件。
-- 手感预设、并排比较、评审与笔记，以及设备方案 JSON、屏幕 PNG 导出。
+- 素材库包含游戏交互库、外形和画面与手感。游戏交互库包含经典小游戏、像素游戏、功能和工具模块、吉蛙、Pingu、网络新增、奇思妙想与锦鲤系列。
+- 设计工作台在同一页选择素材和预览设备。支持装入、排序、移除，切换设备外壳和屏幕，并使用机身按键试玩。
+- 方案库提供底稿和本机保存的方案，可继续设计。工作台支持导出设备方案 JSON 和屏幕 PNG。
+- 奇思妙想提供摄像头手势、赛博圣杯和牛马鼓励器。手势识别使用本地模型，由用户开启摄像头后运行。
 
 ## 本地运行
 
-这是无构建步骤的 HTML / CSS / ES Modules 项目。需要通过 HTTP 服务访问，不能直接双击完整站点的 HTML。
+项目使用 HTML、CSS 和 ES Modules，无需构建。在仓库根目录启动 HTTP 服务：
 
 ```sh
-python3 -m http.server 8766
+python3 -m http.server 8766 --bind 127.0.0.1
 ```
 
-打开 <http://localhost:8766/#studio>。首次体验可打开 <http://localhost:8766/#studio/pingu> 加载 Pingu 配方。工作台、收藏和大部分演示可在静态服务下运行；收藏与方案保存在当前浏览器。
-
-共享游戏评论通过可选的服务端代理运行。静态服务器不会执行 `api/reviews.js`；若需要该功能，可部署到 Vercel，并在项目环境变量中配置：
-
-- `SUPABASE_REVIEW_URL`：兼容评论接口的后端地址。
-- `SUPABASE_REVIEW_ANON_KEY`：该后端使用的访问配置。
-
-实际环境变量、本地部署信息和用户的浏览器数据不随仓库提供。
+打开 <http://127.0.0.1:8766/#library/games> 浏览素材，或进入 <http://127.0.0.1:8766/#design> 搭建设备。方案和工具设置保存在当前浏览器。
 
 ## 目录
 

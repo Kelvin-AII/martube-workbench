@@ -64,7 +64,7 @@ function aimLine(ctx,x,y,a,len=65){ctx.save();ctx.setLineDash([5,6]);line(ctx,x,
 function whack(api){
  const g=session(api,150,30),moles=Array(5).fill(null),flashes=Array(5).fill(0);let spawn=.4;
  g.note='看洞位下方的按键，避开红色炸弹。';
- return g.build({bg:'#e9eddf',update(dt){spawn-=dt;for(let i=0;i<5;i++){flashes[i]=Math.max(0,flashes[i]-dt);if(moles[i]&&(moles[i].life-=dt)<=0)moles[i]=null;}if(spawn<=0){spawn=rand(.45,.8);const free=moles.map((m,i)=>m?null:i).filter(i=>i!==null);if(free.length)moles[free[irand(0,free.length-1)]]={life:rand(1.1,1.7),bomb:Math.random()<.18};}},
+ return g.build({bg:'#edf8fd',update(dt){spawn-=dt;for(let i=0;i<5;i++){flashes[i]=Math.max(0,flashes[i]-dt);if(moles[i]&&(moles[i].life-=dt)<=0)moles[i]=null;}if(spawn<=0){spawn=rand(.45,.8);const free=moles.map((m,i)=>m?null:i).filter(i=>i!==null);if(free.length)moles[free[irand(0,free.length-1)]]={life:rand(1.1,1.7),bomb:Math.random()<.18};}},
  draw(ctx){text(ctx,'每个洞位对应一个按键',320,52,20,P.ink,'center');for(let i=0;i<5;i++){const x=80+i*120;ctx.beginPath();ctx.ellipse(x,285,48,18,0,0,TAU);ctx.fillStyle='#bcc7aa';ctx.fill();if(moles[i]){sprite(api,ctx,moles[i].bomb?'bomb':'mole',x,250,86);if(moles[i].bomb)circle(ctx,x,210,7,P.red);}if(flashes[i]>0)circle(ctx,x,250,48,null,P.gold);roundRect(ctx,x-28,325,56,39,12,flashes[i]>0?P.gold:P.white);text(ctx,['A','S','D','F','G'][i],x,345,18,P.ink,'center');}},
  press(k){const i=Number(k);if(!Number.isInteger(i)||i<0||i>4)return;flashes[i]=.22;if(moles[i]){const bad=moles[i].bomb;g.score=Math.max(0,g.score+(bad?-15:10));moles[i]=null;g.note=bad?'碰到炸弹了，扣 15 分。':'打中了，继续看看其他洞位。';g.sound(bad?'tap':'pop',bad?180:600);}else{g.score=Math.max(0,g.score-1);g.note='这个洞现在没有地鼠。';}}
  });
@@ -74,7 +74,7 @@ function rhythm(api){
  g.note='音符进入横线附近时，按对应轨道。';
  function mistake(){miss++;combo=0;g.note=`失误 ${miss} / 6`;if(miss>=6)g.end(false,'失误达到 6 次，再试一次节奏吧。');}
  return g.build({update(dt){spawn-=dt;if(spawn<=0){spawn=rand(.43,.7);notes.push({lane:irand(0,3),y:38});}for(const n of notes)n.y+=185*dt;for(let i=notes.length-1;i>=0;i--)if(notes[i].y>390){notes.splice(i,1);mistake();}for(let i=0;i<4;i++)glow[i]=Math.max(0,glow[i]-dt);},
- draw(ctx){for(let i=0;i<4;i++){roundRect(ctx,135+i*95,35,85,355,14,glow[i]>0?'#e5d1ae':'#e9eddf');text(ctx,['A','S','D','F'][i],177+i*95,370,18,P.ink,'center');}line(ctx,130,330,515,330,P.coral,4);for(const n of notes)roundRect(ctx,147+n.lane*95,n.y-12,61,24,9,[P.sage,P.blue,P.purple,P.coral][n.lane]);text(ctx,`连击 ${combo} · 失误 ${miss}/6`,320,17,13,P.muted,'center');},
+ draw(ctx){for(let i=0;i<4;i++){roundRect(ctx,135+i*95,35,85,355,14,glow[i]>0?'#e5d1ae':'#edf8fd');text(ctx,['A','S','D','F'][i],177+i*95,370,18,P.ink,'center');}line(ctx,130,330,515,330,P.coral,4);for(const n of notes)roundRect(ctx,147+n.lane*95,n.y-12,61,24,9,[P.sage,P.blue,P.purple,P.coral][n.lane]);text(ctx,`连击 ${combo} · 失误 ${miss}/6`,320,17,13,P.muted,'center');},
  press(k){const lane=Number(k);if(!Number.isInteger(lane)||lane<0||lane>3)return;glow[lane]=.16;const candidates=notes.filter(n=>n.lane===lane),n=candidates.sort((a,b)=>Math.abs(a.y-330)-Math.abs(b.y-330))[0];if(n&&Math.abs(n.y-330)<32){const perfect=Math.abs(n.y-330)<14;notes.splice(notes.indexOf(n),1);g.score+=perfect?20:10;combo++;g.note=perfect?'正好踩上节拍！':'接住了，再稳一点。';g.sound('pop',400+lane*90);}else mistake();}
  });
 }
@@ -113,7 +113,7 @@ function pins(api){
 function target(api){
  const g=session(api,150);let shots=0,mark=null,cool=0;const targetPos=()=>({x:320+205*Math.sin(g.t*1.5),y:220+85*Math.sin(g.t*3)});
  g.note='靶经过中央准星时，按空格射击。';
- return g.build({update(dt){cool=Math.max(0,cool-dt);},draw(ctx){rect(ctx,40,70,560,310,'#e9eddf',22);const p=targetPos();[45,30,15].forEach((r,i)=>circle(ctx,p.x,p.y,r,[P.white,P.coral,P.gold][i]));crosshair(ctx,320,220,23);if(mark&&cool>0){circle(ctx,mark.x,mark.y,9,P.ink);text(ctx,`+${mark.points}`,320,120,26,P.ink,'center');}text(ctx,`已用 ${shots} / 10 发`,320,38,17,P.muted,'center');},
+ return g.build({update(dt){cool=Math.max(0,cool-dt);},draw(ctx){rect(ctx,40,70,560,310,'#edf8fd',22);const p=targetPos();[45,30,15].forEach((r,i)=>circle(ctx,p.x,p.y,r,[P.white,P.coral,P.gold][i]));crosshair(ctx,320,220,23);if(mark&&cool>0){circle(ctx,mark.x,mark.y,9,P.ink);text(ctx,`+${mark.points}`,320,120,26,P.ink,'center');}text(ctx,`已用 ${shots} / 10 发`,320,38,17,P.muted,'center');},
  press(k){if(k!=='action'||cool>0)return;const p=targetPos(),d=dist(p.x,p.y,320,220),points=d<15?50:d<30?25:d<46?10:0;g.score+=points;shots++;mark={x:320,y:220,points};cool=.3;g.note=points?`命中！获得 ${points} 分。`:'落空了，再等靶靠近中心。';g.sound(points?'pop':'tap',points?600:180);if(shots===10)g.end(g.score>=150,`10 发结束，共 ${g.score} 分。`);}
  });
 }

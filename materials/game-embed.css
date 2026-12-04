@@ -53,3 +53,6 @@
 .is-embedded .switcher{margin-top:8px;padding-top:8px;gap:12px}
 .is-embedded .switch-button{min-height:40px;padding:8px 13px;font-size:14px}
 @media(max-width:600px){.is-embedded .main{padding:8px 8px 14px}.is-embedded .game-name h1{font-size:23px}.is-embedded .game-controls{gap:7px}.is-embedded .switcher{gap:7px}.is-embedded .switch-button{padding:8px 10px;font-size:13px}}
+
+/* The game player occupies the full row after removing shared comments. */
+.is-embedded .play-layout{grid-template-columns:minmax(0,1fr)}

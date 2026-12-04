@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>牛马鼓励器</title>
+<link rel="icon" href="../../assets/brand/martube-official.png">
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#d8f4fc}
+body{display:grid;place-items:center}
+canvas{display:block;width:100%;height:100%;max-width:100dvh;max-height:100dvw;aspect-ratio:1;touch-action:manipulation;outline-offset:-4px}
+output{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+</style>
+</head>
+<body>
+<canvas id="game-canvas" width="320" height="320" tabindex="0" aria-label="牛马鼓励器，按键切换读数" aria-describedby="wage-output"></canvas>
+<output id="wage-output" aria-live="off"></output>
+<script type="module" src="./wage-player.js?v=wage1"></script>
+</body>
+</html>

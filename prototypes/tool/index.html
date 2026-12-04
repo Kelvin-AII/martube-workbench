@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarTUBE · 口袋工具</title>
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#e5f5fb}
+body{display:grid;place-items:center}
+canvas{width:100%;height:100%;max-width:100dvh;max-height:100dvw;aspect-ratio:1;display:block;touch-action:none;outline-offset:-3px}
+.sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+</style>
+</head>
+<body>
+<canvas id="game-canvas" width="256" height="256" tabindex="0" aria-describedby="tool-guide tool-output"></canvas>
+<p class="sr-only" id="tool-guide"></p>
+<output class="sr-only" id="tool-output" aria-live="off"></output>
+<p class="sr-only" id="tool-announcement" role="status"></p>
+<script type="module" src="./player.js?v=tools1"></script>
+</body>
+</html>
