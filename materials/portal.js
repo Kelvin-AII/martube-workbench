@@ -13,7 +13,7 @@ import {galleryHtml,bindPrototypeGallery,openPrototypePreview,closePrototypePrev
 import {favoriteIds,toggleStoredFavorite,subscribeFavorites} from './favorites.js';
 import {configureSensory,openSensoryPreview,closeSensoryPreview,refreshSensoryFavorites,unmountSensory} from './sensory-ui.js?v=xiaomark1';
 import {isTactile,updateTactile,tactilePointer,setGravity} from './tactile.js?v=xiaomark1';
-import {categories,items} from './catalog.js?v=xiaomark1';
+import {groups as catalogGroups,categories,items} from './catalog.js?v=xiaomark1';
 import {draw,newState,actions,interact,palettes} from './render.js?v=xiaomark1';
 import {PocketAudio} from './audio.js';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
